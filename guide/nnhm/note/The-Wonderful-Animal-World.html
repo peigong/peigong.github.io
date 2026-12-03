@@ -1,0 +1,310 @@
+<!DOCTYPE HTML>
+<html lang="en" class="rust sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>多彩的动物世界 - 国家自然博物馆 - VET.周培公(https://pg.js.cn)</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon.svg">
+        <link rel="shortcut icon" href="../favicon.png">
+        <link rel="stylesheet" href="../css/variables.css">
+        <link rel="stylesheet" href="../css/general.css">
+        <link rel="stylesheet" href="../css/chrome.css">
+        <link rel="stylesheet" href="../css/print.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../FontAwesome/css/font-awesome.css">
+        <link rel="stylesheet" href="../fonts/fonts.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="highlight-css" href="../highlight.css">
+        <link rel="stylesheet" id="tomorrow-night-css" href="../tomorrow-night.css">
+        <link rel="stylesheet" id="ayu-highlight-css" href="../ayu-highlight.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "rust";
+            const default_dark_theme = "navy";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc.js"></script>
+    </head>
+    <body>
+    <div id="body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('rust')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+            }
+            sidebar_toggle.checked = sidebar === 'visible';
+            html.classList.remove('sidebar-visible');
+            html.classList.add("sidebar-" + sidebar);
+        </script>
+
+        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
+                            <i class="fa fa-bars"></i>
+                        </label>
+                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
+                            <i class="fa fa-paint-brush"></i>
+                        </button>
+                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        </ul>
+                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">国家自然博物馆 - VET.周培公(https://pg.js.cn)</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <i id="print-button" class="fa fa-print"></i>
+                        </a>
+                        <a href="https://github.com/peigong/peigong.github.io" title="Git repository" aria-label="Git repository">
+                            <i id="git-repository-button" class="fa fa-github"></i>
+                        </a>
+                        <a href="https://github.com/peigong/peigong.github.io/edit/master/guide/src/note/The-Wonderful-Animal-World.md" title="Suggest an edit" aria-label="Suggest an edit">
+                            <i id="git-edit-button" class="fa fa-edit"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="search-wrapper" class="hidden">
+                    <form id="searchbar-outer" class="searchbar-outer">
+                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                    </form>
+                    <div id="searchresults-outer" class="searchresults-outer hidden">
+                        <div id="searchresults-header" class="searchresults-header"></div>
+                        <ul id="searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="content" class="content">
+                    <main>
+                        <h1 id="多彩的动物世界"><a class="header" href="#多彩的动物世界">多彩的动物世界</a></h1>
+<h2 id="中国鲎"><a class="header" href="#中国鲎">中国鲎</a></h2>
+<h2 id="日本蝠鲼"><a class="header" href="#日本蝠鲼">日本蝠鲼</a></h2>
+<ul>
+<li>蝠鲼与鲨鱼亲缘关系最近。</li>
+<li>蝠鲼因其游泳姿态与夜里飞行的蝙蝠相似而得名。</li>
+<li>蝠鲼身体扁平；吻端宽而横平；头前有由胸鳍分化出的两个突出的头鳍；尾细长如鞭；鳃孔宽大。</li>
+<li>蝠鲼头前长有由胸鳍分化出的两个突出的头鳍，就像“魔鬼”头上的角一样，所以人们又把它叫作“魔鬼鱼”。</li>
+<li>蝠鲼的英文名是“manta”，源于西班牙语，意思是“毯子”</li>
+<li>蝠鲼在跃出海面前需要做一系列准备工作：在海中以旋转式的游姿上升，接近海面的同时，转速和游速不断加快，直至跃出水面，时而还会伴以漂亮的空翻。</li>
+<li>雌蝠鲼不产卵，是卵胎生的。每次只生一胎，无怪乎它要宠爱独子了。</li>
+<li>蝠鲼的滑翔有时是为了独子被欺，有时是受到敌害的追击，有时可能是身上有寄生虫在作怪，它被折磨得受不了。</li>
+</ul>
+<h2 id="纳氏鹞鲼"><a class="header" href="#纳氏鹞鲼">纳氏鹞鲼</a></h2>
+<h2 id="史氏鲟"><a class="header" href="#史氏鲟">史氏鲟</a></h2>
+<ul>
+<li>史氏鲟为典型的河道鱼，喜栖息在水色透明、石砂底质的水域内。</li>
+<li>身体细长，呈纺锤形，裸露无鳞，为软骨硬鳞鱼。</li>
+<li>腹扁平，体被五行骨板，背部一行，体侧和腹侧各2行。</li>
+<li>史氏鲟分布于俄罗斯境内的黑龙江河口、石勒卡河及额尔古纳河，以及中国黑龙江中游、松花江、乌苏里江。</li>
+<li>史氏鲟因形态奇特，故具有很高的观赏价值，在东南亚、台湾省、香港等地均将其视为上等观赏鱼类。</li>
+</ul>
+<h2 id="圆犁头鳐"><a class="header" href="#圆犁头鳐">圆犁头鳐</a></h2>
+<ul>
+<li>圆犁头鳐为独居的暖水沿岸海水鱼类，于沿岸浅海域至陆棚内约五十米浅水生活，偶入沙泥底潮间带、河口咸淡水及泻湖。</li>
+<li>头部前圆而宽阔，头与胸鳍非常容易区别。</li>
+<li>卵胎生，受精卵于雌体内孵化，胚胎最初以卵黄为食，然后通过特殊结构间接吸收富含粘液、脂肪或蛋白质的子宫液，从而从母亲那里获得额外的营养，每胎产约4尾，长约45厘米，幼鱼于浅海成长。</li>
+<li>圆犁头鳐学名的由源，属名Rhina是希腊语“rhinē”的拉丁语“rhin”，意思是“锉”；而种名ancylostoma是希腊语“ankylos”的拉丁语“ancyl”及希腊语“stoma”的并合，意思分别是“弯”或“曲”的“口”。</li>
+</ul>
+<h2 id="大斑刺鲀"><a class="header" href="#大斑刺鲀">大斑刺鲀</a></h2>
+<ul>
+<li>以底栖无脊椎动物为食，如甲壳类及软体动物，遇敌时通过吸水使身体膨胀自卫。</li>
+<li>体背部褐色，腹部灰白色，体上有一些大形黑斑，斑的边缘有黄色（固定后为白色）环纹。</li>
+<li>体被长棘(jí)，前部棘具2棘根可活动，后部棘具3棘根固定。</li>
+<li>棘(jí)：酸枣树，落叶灌木，茎上多刺。花黄绿色。果实小，味酸，种子可入药。</li>
+<li>棘(jí)：泛指有刺的草木。</li>
+</ul>
+<h2 id="月鱼"><a class="header" href="#月鱼">月鱼</a></h2>
+<ul>
+<li>月鱼是人类发现的第一种温血鱼。</li>
+<li>月鱼是像盘子一般扁平而圆的大鱼，它的英文名字是“moon fish”，月鱼之意。</li>
+</ul>
+<h2 id="皇带鱼"><a class="header" href="#皇带鱼">皇带鱼</a></h2>
+<ul>
+<li>皇带鱼，是月鱼目皇带鱼科皇带鱼属脊索动物。</li>
+<li>因其长长的腹鳍形状像船桨，因此也被称作“摇桨鱼”。</li>
+<li>皇带鱼会因地震而受惊游至浅水避难，所以其的出现预示着会有大地震发生，故有“地震鱼”之称。</li>
+<li>游动速度很慢，也不具备带鱼那样杀伤力强的满口利齿，平时只是头朝上尾朝下漂浮于海底，待猎物游过嘴边时一口吸入，其坚硬的上下颚足以咬碎甲壳类，属于肉食性鱼类。</li>
+<li>最长的硬骨鱼：1963年7月18日，一支海洋科考队在美国新泽西近海观察到一条超长的皇带鱼，长约 5.2 米。（吉尼斯世界纪录）</li>
+</ul>
+<h2 id="翘嘴鲌"><a class="header" href="#翘嘴鲌">翘嘴鲌</a></h2>
+<h2 id="玳瑁"><a class="header" href="#玳瑁">玳瑁</a></h2>
+<ul>
+<li>玳瑁栖息于热带和沿海的珊瑚礁，海湾，河口和清澈的泻湖，相对较浅的水域。</li>
+<li>玳瑁是已知唯一一种主要以海绵为食的爬行动物。</li>
+<li>觅食的一些海绵对于其他生物体来说是剧毒且往往是致命的。</li>
+<li>在捕食刺胞动物时会闭上没有保护结构的眼睛，而且诸如僧帽水母这样的剧毒动物的刺细胞并不能透过玳瑁生有鳞甲的头部，这样玳瑁就不会受到威胁。</li>
+<li>玳瑁的双颚十分有力，可以咬碎蟹壳甚至是极为坚硬厚实的贝壳，如双壳类贝类。</li>
+<li>玳瑁的嘴为其捕食珊瑚缝隙中的小虾和乌贼提供了方便，鹰喙般钩曲的嘴可以轻易的将它们钩出。</li>
+<li>玳瑁古名瑁、文甲，且背上又有十三块状如盾形、分三行做覆瓦状排列的鳞片，所以，玳瑁又叫"十三鳞"、"长寿龟"。</li>
+</ul>
+<h2 id="双角犀鸟"><a class="header" href="#双角犀鸟">双角犀鸟</a></h2>
+<ul>
+<li>雌鸟的羽色和雄鸟相似，只是盔突较小。因雄性成鸟的盔突上面微凹，前缘形成两个角状突起，如同犀牛角而得名。</li>
+<li>上嘴和盔突顶部均为橙红色，嘴侧橙黄色，下嘴呈象牙白色。</li>
+<li>双角犀鸟雄性成鸟长着一个30厘米长的大嘴和一个大而宽的盔突，盔突的上面微凹，前缘形成两个角状突起，如同犀牛鼻子上的大角，又好像古代武士的头盔，非常威武，因此得名双角犀鸟。</li>
+</ul>
+<h2 id="白冠长尾雉"><a class="header" href="#白冠长尾雉">白冠长尾雉</a></h2>
+<h2 id="双垂鹤鸵"><a class="header" href="#双垂鹤鸵">双垂鹤鸵</a></h2>
+<h2 id="丹顶鹤"><a class="header" href="#丹顶鹤">丹顶鹤</a></h2>
+<h2 id="北极熊"><a class="header" href="#北极熊">北极熊</a></h2>
+<h2 id="企鹅"><a class="header" href="#企鹅">企鹅</a></h2>
+<h2 id="小熊猫"><a class="header" href="#小熊猫">小熊猫</a></h2>
+<h2 id="中美小食蚁兽"><a class="header" href="#中美小食蚁兽">中美小食蚁兽</a></h2>
+<h2 id="中华穿山甲"><a class="header" href="#中华穿山甲">中华穿山甲</a></h2>
+<h2 id="动物"><a class="header" href="#动物">动物</a></h2>
+<p>动物是在生命周期的某个阶段能够自主活动的多细胞异养真核生物。</p>
+<p>无脊柱动物主要包括多孔动物、刺胞动物、扁形动物、线虫动物、环节动物、软体动物、节肢动物、棘皮动物。</p>
+<ol>
+<li>多孔动物体表有很多小孔，又称海绵动物，细胞内消化。</li>
+<li>棘胞动物细胞外消化，有口无肛门。水螅型固着生活，水母型漂浮生活。</li>
+<li>扁形动物，开始对称，有前后、左右、背腹，神经感官向体前集中，逐渐形成头部。</li>
+<li>线虫动物，假体腔，有口有肛门。蛔虫。</li>
+<li>环节动物，真体腔和体节增强了运动功能。蚯蚓。</li>
+<li>软体动物，通称贝类。章鱼是头足纲，不像贝壳。蜗牛是腹足，蚌是双壳类。鹬(yù)蚌相争。</li>
+<li>节肢动物，肢体外骨骼。螃蟹。</li>
+<li>棘皮动物，内骨骼。海星。</li>
+</ol>
+<p>脊柱动物包括圆口类、鱼类、两栖类、爬行类、鸟类和哺乳类。</p>
+<ol>
+<li>圆口类。</li>
+<li>鱼类分为软骨鱼、硬骨鱼。</li>
+</ol>
+<h2 id="人是不是动物人有没有鳃裂"><a class="header" href="#人是不是动物人有没有鳃裂">人是不是动物，人有没有鳃裂？</a></h2>
+<h2 id="海马章鱼和水母"><a class="header" href="#海马章鱼和水母">海马、章鱼和水母</a></h2>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../note/The-Rise-of-Vertebrates.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <i class="fa fa-angle-left"></i>
+                            </a>
+
+                            <a rel="next prefetch" href="../note/Insect-World.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <i class="fa fa-angle-right"></i>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../note/The-Rise-of-Vertebrates.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <i class="fa fa-angle-left"></i>
+                    </a>
+
+                    <a rel="next prefetch" href="../note/Insect-World.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <i class="fa fa-angle-right"></i>
+                    </a>
+            </nav>
+
+        </div>
+
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr.min.js"></script>
+        <script src="../mark.min.js"></script>
+        <script src="../searcher.js"></script>
+
+        <script src="../clipboard.min.js"></script>
+        <script src="../highlight.js"></script>
+        <script src="../book.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+    </div>
+    </body>
+</html>

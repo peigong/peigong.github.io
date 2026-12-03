@@ -1,0 +1,292 @@
+<!DOCTYPE HTML>
+<html lang="en" class="rust sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>神奇的非洲 - 国家自然博物馆 - VET.周培公(https://pg.js.cn)</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon.svg">
+        <link rel="shortcut icon" href="../favicon.png">
+        <link rel="stylesheet" href="../css/variables.css">
+        <link rel="stylesheet" href="../css/general.css">
+        <link rel="stylesheet" href="../css/chrome.css">
+        <link rel="stylesheet" href="../css/print.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../FontAwesome/css/font-awesome.css">
+        <link rel="stylesheet" href="../fonts/fonts.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="highlight-css" href="../highlight.css">
+        <link rel="stylesheet" id="tomorrow-night-css" href="../tomorrow-night.css">
+        <link rel="stylesheet" id="ayu-highlight-css" href="../ayu-highlight.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "rust";
+            const default_dark_theme = "navy";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc.js"></script>
+    </head>
+    <body>
+    <div id="body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('rust')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+            }
+            sidebar_toggle.checked = sidebar === 'visible';
+            html.classList.remove('sidebar-visible');
+            html.classList.add("sidebar-" + sidebar);
+        </script>
+
+        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
+                            <i class="fa fa-bars"></i>
+                        </label>
+                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
+                            <i class="fa fa-paint-brush"></i>
+                        </button>
+                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        </ul>
+                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">国家自然博物馆 - VET.周培公(https://pg.js.cn)</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <i id="print-button" class="fa fa-print"></i>
+                        </a>
+                        <a href="https://github.com/peigong/peigong.github.io" title="Git repository" aria-label="Git repository">
+                            <i id="git-repository-button" class="fa fa-github"></i>
+                        </a>
+                        <a href="https://github.com/peigong/peigong.github.io/edit/master/guide/src/note/Amazing-Africa.md" title="Suggest an edit" aria-label="Suggest an edit">
+                            <i id="git-edit-button" class="fa fa-edit"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="search-wrapper" class="hidden">
+                    <form id="searchbar-outer" class="searchbar-outer">
+                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                    </form>
+                    <div id="searchresults-outer" class="searchresults-outer hidden">
+                        <div id="searchresults-header" class="searchresults-header"></div>
+                        <ul id="searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="content" class="content">
+                    <main>
+                        <h1 id="神奇的非洲"><a class="header" href="#神奇的非洲">神奇的非洲</a></h1>
+<p>非洲的气候：地中海气候、热带沙漠气候、热带草原气候、热带雨林气候</p>
+<p>热带雨林气候主要在非洲刚果河流域、刚果盆地和几内亚湾沿岸一带。刚果大猩猩和霍加皮。</p>
+<p>撒哈拉沙漠是世界上最大的沙漠，常年干燥，风沙大，夏季酷热。</p>
+<ul>
+<li>大耳狐的大耳朵可以迅速散热。</li>
+<li>鼠类和蜥蜴有很强的耐旱能力。</li>
+<li>穴居的荒漠动物白天在洞穴中躲避高温，夜晚出来觅食。</li>
+</ul>
+<p>热带草原气候，夏季多雨，冬季干旱。</p>
+<ul>
+<li>非洲羚羊和狮子</li>
+</ul>
+<h2 id="贝林先生"><a class="header" href="#贝林先生">贝林先生</a></h2>
+<h2 id="驼鸟"><a class="header" href="#驼鸟">驼鸟</a></h2>
+<h2 id="斑马"><a class="header" href="#斑马">斑马</a></h2>
+<ul>
+<li>斑马是黑皮白毛，还是白皮黑毛。</li>
+</ul>
+<h2 id="长颈鹿"><a class="header" href="#长颈鹿">长颈鹿</a></h2>
+<ul>
+<li>长颈鹿是陆地上最高的动物</li>
+<li>偶蹄目，反刍亚目，长颈鹿属，长颈鹿种。牛科、鹿科、长颈鹿科。</li>
+<li>长颈鹿血压有多高</li>
+<li>脖子为什么那么长？用进废退，自然选择，性选择。</li>
+<li>雄鹿的脖子最长可达2米，但是颈椎也像其他哺乳动物一样只有7块。只不过第一块颈椎骨都大而发达，大约有30~40厘米长。</li>
+</ul>
+<h2 id="奇异的非洲动物"><a class="header" href="#奇异的非洲动物">奇异的非洲动物</a></h2>
+<ul>
+<li>非洲象是陆地上最大的动物</li>
+<li>河马是陆地上第二大的动物</li>
+<li>非洲狮号称百兽之王</li>
+<li>黑背胡狼，被看做地狱和死亡之神，一夫一妻制。</li>
+</ul>
+<h2 id="食物链"><a class="header" href="#食物链">食物链</a></h2>
+<p>食物链的概念由英国动物学家埃尔顿在1927年首次提出。</p>
+<p>食物链是一种食物路径，能量在不同生物间传递，单向传导并且逐级递减。</p>
+<p>食物链很少包括六个以上的特种，分为捕食性、寄生性、腐生性和碎食性等几种类型。</p>
+<h3 id="非洲草原自给自足的生态系统"><a class="header" href="#非洲草原自给自足的生态系统">非洲草原自给自足的生态系统</a></h3>
+<ul>
+<li>食草动物被食肉动物追赶，不断变更地方，草原植物就不会被过分啃食。</li>
+<li>体弱病残者被淘汰，稳定了食草动物的数量，并保证了群体的质量。</li>
+<li>秃鹫和斑鬣狗为草原清除腐尸，蜣螂清理了粪便并给草原施了底肥。</li>
+</ul>
+<h3 id="非洲草原的食物链"><a class="header" href="#非洲草原的食物链">非洲草原的食物链</a></h3>
+<ul>
+<li>草原植物是生产者</li>
+<li>斑马、羚羊等食草动物吃草原植物，初级消费者</li>
+<li>狮子、猎豹等大型食肉动物追杀和捕食草食动物，次级消费者</li>
+<li>土狼、斑鬣狗和兀鹫等食腐动物清理尸体，分解者</li>
+</ul>
+<h2 id="非洲大迁徙"><a class="header" href="#非洲大迁徙">非洲大迁徙</a></h2>
+<p>为了寻找更好的食物和水源，非洲草原上善于奔跑的野生动物每年都进行一次大迁徒。</p>
+<p>参加迁徒的动物有斑马、黑尾牛羚等食草动物，紧随其后的是成群结队的非洲狮等食肉动物。</p>
+<p>只有30%的迁徙动物能回到出发地，跟他们一起回来的，还有在旅途中诞生的数十万个新生命。</p>
+<h3 id="为什么要迁徙"><a class="header" href="#为什么要迁徙">为什么要迁徙</a></h3>
+<p>有学者认为，非洲草原动物黑尾牛羚（俗称角马）迁徙的原动力是季节性风雨。</p>
+<p>也有不同的理论，例如在马赛马拉地区被天敌捕食的风险高，有致命的采采蝇或过度潮湿带来的蹄部疾病，等等。</p>
+<p>现代生物学家认为：动物迁徙的根本原因是自然选择，迁徙使动物更有可能获得食物资源，进而在自然选择中胜出，比不迁徙的种类能留下更多的后代。</p>
+<h3 id="哪些动物参加迁徙"><a class="header" href="#哪些动物参加迁徙">哪些动物参加迁徙</a></h3>
+<ul>
+<li>打头阵的是爱吃高层长草的20多万匹草原斑马。</li>
+<li>中层草留给爱吃短草的100万头黑尾牛羚，是迁徙的主力军。</li>
+<li>50万只瞪羚吃底层短草或刚刚长出的嫩草。</li>
+</ul>
+<h3 id="迁徙的时间和路线"><a class="header" href="#迁徙的时间和路线">迁徙的时间和路线</a></h3>
+<ul>
+<li>每年12月至次年5月，参加迁徙的食草动物散布在塞伦盖蒂东南面和恩戈罗戈罗保护区的草原上。</li>
+<li>5月中下旬和6月，随着旱季来临，食草动物向温暖的北方迁徙。</li>
+<li>7月到达马拉河一线。</li>
+<li>8~9月间去马赛马拉，寻找水源和食物。</li>
+<li>10月和11月，塞伦盖蒂草原开始返青，动物们再从东线南迁到塞伦盖蒂，开始一个新的循环。</li>
+</ul>
+<h2 id="非洲动物的生存智慧"><a class="header" href="#非洲动物的生存智慧">非洲动物的生存智慧</a></h2>
+<h2 id="云南卞氏兽"><a class="header" href="#云南卞氏兽">云南卞氏兽</a></h2>
+<p>卞氏兽是爬行动物向哺乳动物进化支系上的一个过渡类型，头骨构造很像哺乳动物，下颌构造还是爬行动物式的。</p>
+<p>这一类动物，也被称为似哺乳爬行动物。他们的存在表明，爬行动物的一支，在恐龙尚未出现之前就已经向哺乳动物发展。</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../note/Massai,Africas-Warriors.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <i class="fa fa-angle-left"></i>
+                            </a>
+
+                            <a rel="next prefetch" href="../note/The-Origin-of-Human-Beings.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <i class="fa fa-angle-right"></i>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../note/Massai,Africas-Warriors.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <i class="fa fa-angle-left"></i>
+                    </a>
+
+                    <a rel="next prefetch" href="../note/The-Origin-of-Human-Beings.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <i class="fa fa-angle-right"></i>
+                    </a>
+            </nav>
+
+        </div>
+
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr.min.js"></script>
+        <script src="../mark.min.js"></script>
+        <script src="../searcher.js"></script>
+
+        <script src="../clipboard.min.js"></script>
+        <script src="../highlight.js"></script>
+        <script src="../book.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+    </div>
+    </body>
+</html>
