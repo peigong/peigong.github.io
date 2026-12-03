@@ -24,7 +24,7 @@
     - [古琴（音乐术语一）](./the-Inner-Eastern-Palaces/gu-qin-shu-yu-1.md)
     - [古琴（音乐术语二）](./the-Inner-Eastern-Palaces/gu-qin-shu-yu-2.md)
     - [四大名琴](./the-Inner-Eastern-Palaces/si-da-ming-qin.md)
-- [内西路](./the-Inner-Western-Palaces/README.md.md)
+- [内西路](./the-Inner-Western-Palaces/README.md)
     - [养心殿](./the-Inner-Western-Palaces/the-hall-of-mental-cultivation.md)
     - [螽斯门](./the-Inner-Western-Palaces/zhong-si-men.md)
 - [宁寿全宫](./the-Palace-of-Tranquil-Longevity/README.md)
