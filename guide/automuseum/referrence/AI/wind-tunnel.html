@@ -1,0 +1,293 @@
+<!DOCTYPE HTML>
+<html lang="en" class="rust sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>风洞实验中的气流液化 - 北京汽车博物馆 - VET.周培公(https://pg.js.cn)</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../../favicon.svg">
+        <link rel="shortcut icon" href="../../favicon.png">
+        <link rel="stylesheet" href="../../css/variables.css">
+        <link rel="stylesheet" href="../../css/general.css">
+        <link rel="stylesheet" href="../../css/chrome.css">
+        <link rel="stylesheet" href="../../css/print.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../../FontAwesome/css/font-awesome.css">
+        <link rel="stylesheet" href="../../fonts/fonts.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="highlight-css" href="../../highlight.css">
+        <link rel="stylesheet" id="tomorrow-night-css" href="../../tomorrow-night.css">
+        <link rel="stylesheet" id="ayu-highlight-css" href="../../ayu-highlight.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../../";
+            const default_light_theme = "rust";
+            const default_dark_theme = "navy";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../../toc.js"></script>
+    </head>
+    <body>
+    <div id="body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('rust')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+            }
+            sidebar_toggle.checked = sidebar === 'visible';
+            html.classList.remove('sidebar-visible');
+            html.classList.add("sidebar-" + sidebar);
+        </script>
+
+        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../../toc.html"></iframe>
+            </noscript>
+            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
+                            <i class="fa fa-bars"></i>
+                        </label>
+                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
+                            <i class="fa fa-paint-brush"></i>
+                        </button>
+                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        </ul>
+                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">北京汽车博物馆 - VET.周培公(https://pg.js.cn)</h1>
+
+                    <div class="right-buttons">
+                        <a href="../../print.html" title="Print this book" aria-label="Print this book">
+                            <i id="print-button" class="fa fa-print"></i>
+                        </a>
+                        <a href="https://github.com/peigong/peigong.github.io" title="Git repository" aria-label="Git repository">
+                            <i id="git-repository-button" class="fa fa-github"></i>
+                        </a>
+                        <a href="https://github.com/peigong/peigong.github.io/edit/master/guide/src/referrence/AI/wind-tunnel.md" title="Suggest an edit" aria-label="Suggest an edit">
+                            <i id="git-edit-button" class="fa fa-edit"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="search-wrapper" class="hidden">
+                    <form id="searchbar-outer" class="searchbar-outer">
+                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                    </form>
+                    <div id="searchresults-outer" class="searchresults-outer hidden">
+                        <div id="searchresults-header" class="searchresults-header"></div>
+                        <ul id="searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="content" class="content">
+                    <main>
+                        <h1 id="风洞实验中的气流液化"><a class="header" href="#风洞实验中的气流液化">风洞实验中的气流液化</a></h1>
+<p>“气流液化”更准确的说法是超声速/高超声速喷管膨胀导致的气流凝结，它是高马赫数风洞绕不开的一道工程门槛，也是低温风洞必须小心翼翼避开的相变边界。</p>
+<h2 id="它到底发生在哪个环节"><a class="header" href="#它到底发生在哪个环节">它到底发生在哪个环节</a></h2>
+<p>要紧的不是储罐、不是稳定段，而是拉瓦尔喷管喉道之后到试验段这一段。气流的完整历程是这样的：</p>
+<ul>
+<li>稳定段：高压（几十个大气压）、高温（几百到上千 K），空气是纯粹的过热水蒸气式状态，离液化线远得很。</li>
+<li>喉道：气流加速到声速，温度和压力开始陡降。</li>
+<li>扩张段到试验段：气流继续等熵膨胀到 Ma 4.5、5、7、10……静温沿等熵线一路狂跌。到某一截面，静温会跌破空气（主要是氧）的饱和线，进入过冷区；再往下一点，液滴成核爆发、迅速长大，形成气-液两相流。</li>
+</ul>
+<p>换句话说，上游越热、压力越大，喷管才能把气流加速得越快而“不结冰”。这也是高超声速风洞为什么必须配加热器——不是模拟高温，而是防止自己被自己的低温“冻住”。</p>
+<h2 id="什么条件下会真的液化"><a class="header" href="#什么条件下会真的液化">什么条件下会真的液化</a></h2>
+<p>能不能液化，取决于总温、总压、马赫数、介质成分这四个参数的组合。</p>
+<p>对以空气为介质的常规高超声速风洞，工程上以“氧气不凝结”作为加热温度的下限判据——原因在于：在相同温度、相同分压的条件下，氧的饱和蒸气压比氮低得多，所以氧会先达到凝结条件；当然实际谁先凝还要看各自分压和饱和曲线。给定总压后，每个马赫数都对应一个最低允许总温，低于这条线，试验段必凝。</p>
+<p>一组参考值（此类风洞示意图资料）给出的口径：</p>
+<p>马赫数 允许的最低上游总温 对应试验段静温
+Ma 10 约 1100 K（约 830℃） 约 52 K（约 -220℃）</p>
+<p>也就是说，Ma10 工况下试验段静温会掉到 -220℃ 附近，已经深深扎进氧的液化区，上游必须先“烧热”到 800℃ 以上，膨胀下来才能勉强站在液化线之上。</p>
+<p>科普中国的口径更简洁：若稳定段就是常温常压，膨胀到 Ma5 以上气流静温就跌破空气液化点，必然出现凝结。这也是为什么传统把 Ma5 定为超声速风洞与高超声速风洞分界的真正原因——不是气动理论的分界，而是“要不要给气流加热”的分界。</p>
+<p>顺带说一句，这个分界不是硬门槛：常规跨超声速风洞做 Ma4.5 试验时，也常常伴生空气液化，导致试验数据可信度下降，所以高超声速风洞里专门研制 Ma4.5 喷管并配上加热能力，反而能拿到更准的数据。</p>
+<h2 id="微观过程为什么不是一过饱和线就立刻凝"><a class="header" href="#微观过程为什么不是一过饱和线就立刻凝">微观过程：为什么不是一过饱和线就立刻凝</a></h2>
+<p>这是最容易被外行误解的地方。气流跨过饱和线那一刻不会立刻凝出液滴，因为新相形成要翻过一道成核能垒——从零诞生一个液滴，需要克服表面张力。所以气流会继续膨胀、继续降温，进入过冷/过饱和的亚稳状态。</p>
+<p>直到过冷度累积到某个临界值（不同工况量级差别很大），成核率会突然爆发——相关拉瓦尔喷管计算案例中，成核率峰值可达到 10²²~10²⁵ m⁻³·s⁻¹ 量级——大量临界尺寸的核心几乎在同一瞬间冒出来，随后液滴迅速长大。</p>
+<p>这一爆发区在空间上很薄，肉眼和纹影都看得见，它就是著名的凝结激波（condensation shock）：</p>
+<ul>
+<li>成核瞬间释放大量凝结潜热注入气流</li>
+<li>局部压力、温度陡升，马赫数陡降</li>
+<li>激波面呈 X 形，从喷管边界向中心交汇，随后逐渐消退</li>
+</ul>
+<p>凝结激波和气动激波有个关键区别——它下游的速度场、压力场不会像气动激波那样畸变，气流也不会被压回亚声速，但试验区流场的均匀性已经被破坏了。</p>
+<p>试验段里会看到什么</p>
+<ul>
+<li>干燥空气风洞（无加热运行）：强光穿过试验段会看到清晰的光路，像手电照进雾里——这是氧、氮自身的液滴在散射光。</li>
+<li>燃烧加热风洞：燃烧产物里带水蒸气，膨胀时水汽先凝结，同样形成可见雾；这类风洞里白雾更多来自水汽，而不是空气本身。</li>
+<li>低温风洞（用氮气或低温氮气做介质）：有意靠近饱和线运行以抬高雷诺数，凝结控制是它的核心工艺窗口。</li>
+</ul>
+<p>💡 提醒一下：日常在风洞视频里看到的白色尾迹，绝大多数要么是人工撒的示踪粒子，要么是水汽凝结形成的雾——真正的“空气自身液化”只在干燥空气 + 高马赫数 + 未充分预热这三个条件同时满足时才稳定出现。
+危害：为什么工程上必须消灭它</p>
+<p>一旦试验段变成气-液两相流，麻烦是一连串的：</p>
+<ul>
+<li>流场参数偏离设计值：马赫数下降、总压损失、静温静压升高，试验区不再是“干净”的等熵流</li>
+<li>凝结激波扰乱均匀性：模型表面压力分布被叠加了一层非物理的扰动，测出来的气动力数据不可信</li>
+<li>光学测量失效：纹影、激光散射、PLIF 等光测方法会被液滴散射彻底污染</li>
+<li>液滴冲蚀：高速液滴砸在模型和喷管壁面上，长时间运行有冲蚀风险</li>
+<li>低温风洞的相变耦合：模型头部激波压缩区温度压强又突然升高，液滴会再蒸发，形成“喷管凝结—模型再蒸发”的复杂相变循环，进一步污染数据</li>
+</ul>
+<h2 id="工程上怎么抑制"><a class="header" href="#工程上怎么抑制">工程上怎么抑制</a></h2>
+<p>思路就一条——让气流的静温全程待在饱和线之上，具体有四条常见路径：</p>
+<ol>
+<li>上游预热（最常见）</li>
+</ol>
+<p>常规高超声速风洞的标准配置。加热器按结构分两类：</p>
+<ul>
+<li>连续式：电阻、燃油、燃气加热，适合长运行时间的连续式风洞</li>
+<li>蓄热式：用小功率长时间把蓄热元件（不锈钢蓄热板、氧化铝卵石床、氧化锆卵石床）烧到高温，再让高压气流穿过吸热，适合暂冲式风洞</li>
+</ul>
+<p>按加热介质能达到的总温：</p>
+<ul>
+<li>镍铬电阻加热 → 约 1000 K</li>
+<li>铁铬铝电阻加热 → 约 1450 K</li>
+<li>氧化铝卵石床 → 约 1670 K</li>
+<li>氧化锆卵石床 → 约 2500 K</li>
+<li>石墨电阻加热 → 约 2800 K</li>
+</ul>
+<p>马赫数越高，需要的总温越高，Ma10 工况至少要 1100 K 起步。</p>
+<ol start="2">
+<li>把空气彻底干燥</li>
+</ol>
+<p>减少水汽这个“更容易凝的组分”。工程判据直接以氧的凝结线为准，就是因为干燥之后空气里只剩氧和氮要操心。</p>
+<ol start="3">
+<li>换介质</li>
+</ol>
+<p>低密度风洞、低温风洞干脆不用空气，改用纯氮气做介质——物性单一、相变曲线清楚、低温下不出现氧凝结这种双组分麻烦。</p>
+<ol start="4">
+<li>收敛运行包线</li>
+</ol>
+<p>对给定风洞，把总压、总温、马赫数的组合限制在“Wilson 点”（成核爆发点）之上。低温风洞的设计会专门画一张运行包络线图，把液化区、真实气体效应区、设备能力区都标出来，试验点必须落在安全区内。</p>
+<h2 id="和真实气体效应的关系"><a class="header" href="#和真实气体效应的关系">和“真实气体效应”的关系</a></h2>
+<p>气流液化属于低温端的真实气体效应，是“理想气体假设失效”的一种表现。而在高超声速的另一端——马赫 8 以上、总温极高时——空气会走向另一个极端：氧分子先离解成氧原子、氮分子随后离解，甚至电离成等离子体。所以高超声速风洞的设计空间其实被两头夹着：</p>
+<ul>
+<li>总温太低 → 试验段液化，两相流毁掉流场</li>
+<li>总温太高 → 分子离解，介质已经不是“空气”</li>
+</ul>
+<p>真正的高焓风洞（激波风洞、爆轰驱动风洞、电弧风洞）专门冲着后者去，用来模拟再入大气层的极端环境；而常规高超声速风洞则卡在两条线之间，靠加热器把总温抬到“不液化但也不离解”的窗口里。</p>
+<p>⚠️ 一个常被忽略的点：液化判据不是只看马赫数。同样是 Ma5，如果稳定段总压低、气流膨胀率小、过冷度累积不足，可能不凝；反之 Ma4.5 也可能凝——西工大那篇 Ma4.5 喷管研制论文就是典型例子。所以工程上从来不用“某马赫数以下不凝”这种说法，都是画总温—总压—马赫数三维包络来卡边界。</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../../referrence/AI/BMW.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <i class="fa fa-angle-left"></i>
+                            </a>
+
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../../referrence/AI/BMW.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <i class="fa fa-angle-left"></i>
+                    </a>
+
+            </nav>
+
+        </div>
+
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../../elasticlunr.min.js"></script>
+        <script src="../../mark.min.js"></script>
+        <script src="../../searcher.js"></script>
+
+        <script src="../../clipboard.min.js"></script>
+        <script src="../../highlight.js"></script>
+        <script src="../../book.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+    </div>
+    </body>
+</html>

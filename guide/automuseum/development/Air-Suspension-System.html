@@ -1,0 +1,229 @@
+<!DOCTYPE HTML>
+<html lang="en" class="rust sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>空气悬挂系统 - 北京汽车博物馆 - VET.周培公(https://pg.js.cn)</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon.svg">
+        <link rel="shortcut icon" href="../favicon.png">
+        <link rel="stylesheet" href="../css/variables.css">
+        <link rel="stylesheet" href="../css/general.css">
+        <link rel="stylesheet" href="../css/chrome.css">
+        <link rel="stylesheet" href="../css/print.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../FontAwesome/css/font-awesome.css">
+        <link rel="stylesheet" href="../fonts/fonts.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="highlight-css" href="../highlight.css">
+        <link rel="stylesheet" id="tomorrow-night-css" href="../tomorrow-night.css">
+        <link rel="stylesheet" id="ayu-highlight-css" href="../ayu-highlight.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "rust";
+            const default_dark_theme = "navy";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc.js"></script>
+    </head>
+    <body>
+    <div id="body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('rust')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+            }
+            sidebar_toggle.checked = sidebar === 'visible';
+            html.classList.remove('sidebar-visible');
+            html.classList.add("sidebar-" + sidebar);
+        </script>
+
+        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
+                            <i class="fa fa-bars"></i>
+                        </label>
+                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
+                            <i class="fa fa-paint-brush"></i>
+                        </button>
+                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        </ul>
+                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">北京汽车博物馆 - VET.周培公(https://pg.js.cn)</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <i id="print-button" class="fa fa-print"></i>
+                        </a>
+                        <a href="https://github.com/peigong/peigong.github.io" title="Git repository" aria-label="Git repository">
+                            <i id="git-repository-button" class="fa fa-github"></i>
+                        </a>
+                        <a href="https://github.com/peigong/peigong.github.io/edit/master/guide/src/development/Air-Suspension-System.md" title="Suggest an edit" aria-label="Suggest an edit">
+                            <i id="git-edit-button" class="fa fa-edit"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="search-wrapper" class="hidden">
+                    <form id="searchbar-outer" class="searchbar-outer">
+                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                    </form>
+                    <div id="searchresults-outer" class="searchresults-outer hidden">
+                        <div id="searchresults-header" class="searchresults-header"></div>
+                        <ul id="searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="content" class="content">
+                    <main>
+                        <h1 id="空气悬挂系统"><a class="header" href="#空气悬挂系统">空气悬挂系统</a></h1>
+<p>一辆高品质的SUV既要拥有轿车的舒适性，又要兼顾越野车的通过性能，空气悬挂系统是实现这目标的最佳选择，根据路况的不同以及距离传感器的信号，行车电脑会判断出车身高度变化，再控制空气压缩机和排气阀门，使弹簧自动压缩或伸长，从而降低或升高底盘离地间隙，以增加高速车身稳定性或复杂路况的通过性。</p>
+<h2 id="基本简介"><a class="header" href="#基本简介">基本简介</a></h2>
+<p>通常来讲，装备空气式可调悬架的车型前轮和后轮的附近都会设有离地距离传感器，按离地距离传感器的输出信号，行车电脑会判断出车身高度变化，再控制空气压缩机和排气阀门，使弹簧自动压缩或伸长，从而降低或升高底盘离地间隙，以增加高速车身稳定性或复杂路况的通过性。</p>
+<h2 id="产生背景"><a class="header" href="#产生背景">产生背景</a></h2>
+<p>空气悬架从十九世纪中期诞生以来，经历了一个世纪的发展，经历了“气动弹簧-气囊复合式悬架→半主动空气悬架→中央充放气悬架（即ECAS电控空气悬架系统）”等多种变化型式。到二十世纪五十年代才被应用在载重车、大客车、小轿车及铁道汽车上。目前国外高级大客车几乎全部使用空气悬架,重型载货车使用空气悬架的比例已达80%以上，空气悬架在轻型汽车上的应用量也在迅速上升。部分轿车也逐渐安装使用空气悬架，如美国的林肯、德国的Benz300SE和Benz600等。在一些特种车辆（如对防震要求较高的仪表车、救护车、特种军用车及要求的集装箱运输车等）上，空气悬架的使用几乎为唯一选择。而我国仍处于起步阶段，空气悬架系统只应用在一些豪华客车和少部分重型货车和挂车上。</p>
+<h2 id="功能作用"><a class="header" href="#功能作用">功能作用</a></h2>
+<p>在日常调节中，空气悬架会有几个状态。1、保持状态。当车辆被举升器举起，离开地面时，空气悬架系统将关闭相关的电磁阀，同时电脑记忆车身高度，使车辆落地后保持原来高度：2、正常状态，即发动机运转状态。行车过程中，若车身高度变化超过一定范围，空气悬架系统将每隔一段时间调整车身高度：3、唤醒状态。当空气悬架系统被遥控钥匙、车门开关或行李厢盖开关唤醒后，系统将通过车身水平传感器检查车身高度。如果车身高度低于正常高度一定程度，储气罐将提供压力使车身升至正常高度。同时，空气悬架可以调节减震器软硬度，包括软态、正常及硬态3个状态（也有标注成舒适、普通、运动三个模式等），驾驶者可以通过车内的控制钮进行控制。</p>
+<p>当然，相比传统悬架，由于空气式可调悬架结构较为复杂，其出现故障的几率和频率也会高于螺旋弹簧悬架系统，而用空气作为调整底盘高度的动力来源，相关部件的密封性也是一个问题，另外，如果频繁地调整底盘高度，还有可能造成气泵系统局部过热，会大大缩短气泵的使用寿命。当然，随着技术水平的不断提高，很多问题都得到了良好的解决，同时，应用的车型也越来越广泛。</p>
+<h2 id="空气弹簧的分类"><a class="header" href="#空气弹簧的分类">空气弹簧的分类</a></h2>
+<p>空气弹簧按气囊结构型式可以分成囊式、膜式和复合式三种。</p>
+<p>1）气室容积相同时，气囊曲数愈多弹簧刚度愈小，但曲数太多，弹簧横向稳定性不好。囊式空气弹簧有效面积变化率大，弹簧刚度较高，因此，通常采用增加辅助气室办法减小弹簧刚度。压力较高时，增加辅助气室容积对弹簧刚度影响更为明显，但这种影响随着容积的增加而减小。对囊式空气弹簧来说，适当选择弹簧有效面积变化率和辅助气室容积，可得到适当的弹簧刚度。囊式空气弹簧由于工作时橡胶膜曲率变化小，弹簧使用寿命长。</p>
+<p>2）膜式空气弹簧有效面积变化率比囊式小，因此在没有辅助气室的情况下，可以得到较低的弹簧刚度。它以通过改变活塞形状和尺寸控制其有效面积变化率，得到更为理想的反S形的弹性特性曲线。而囊式空气弹簧是难以做到的。另外，从弹簧密封形式看，膜式空气弹簧可以采用压力自封式，结构简单、成本低。膜式空气弹簧使用寿命一般不如囊式长，目前汽车上使用较多的还是膜式空气弹簧。</p>
+<p>3）从结构上看，复合式空气弹簧是介于前两者之间的一种型式，它综合了上述两种空气弹簧的优点，具有较低的弹簧刚度，但制造工艺复杂。</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../development/Horizontally-opposed-engine.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <i class="fa fa-angle-left"></i>
+                            </a>
+
+                            <a rel="next prefetch" href="../development/wind-tunnel.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <i class="fa fa-angle-right"></i>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../development/Horizontally-opposed-engine.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <i class="fa fa-angle-left"></i>
+                    </a>
+
+                    <a rel="next prefetch" href="../development/wind-tunnel.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <i class="fa fa-angle-right"></i>
+                    </a>
+            </nav>
+
+        </div>
+
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr.min.js"></script>
+        <script src="../mark.min.js"></script>
+        <script src="../searcher.js"></script>
+
+        <script src="../clipboard.min.js"></script>
+        <script src="../highlight.js"></script>
+        <script src="../book.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+    </div>
+    </body>
+</html>

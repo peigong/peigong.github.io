@@ -1,0 +1,283 @@
+<!DOCTYPE HTML>
+<html lang="en" class="rust sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>奔驰汽车的创始人夫妇 - 北京汽车博物馆 - VET.周培公(https://pg.js.cn)</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../../favicon.svg">
+        <link rel="shortcut icon" href="../../favicon.png">
+        <link rel="stylesheet" href="../../css/variables.css">
+        <link rel="stylesheet" href="../../css/general.css">
+        <link rel="stylesheet" href="../../css/chrome.css">
+        <link rel="stylesheet" href="../../css/print.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../../FontAwesome/css/font-awesome.css">
+        <link rel="stylesheet" href="../../fonts/fonts.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="highlight-css" href="../../highlight.css">
+        <link rel="stylesheet" id="tomorrow-night-css" href="../../tomorrow-night.css">
+        <link rel="stylesheet" id="ayu-highlight-css" href="../../ayu-highlight.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../../";
+            const default_light_theme = "rust";
+            const default_dark_theme = "navy";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../../toc.js"></script>
+    </head>
+    <body>
+    <div id="body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('rust')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+            }
+            sidebar_toggle.checked = sidebar === 'visible';
+            html.classList.remove('sidebar-visible');
+            html.classList.add("sidebar-" + sidebar);
+        </script>
+
+        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../../toc.html"></iframe>
+            </noscript>
+            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
+                            <i class="fa fa-bars"></i>
+                        </label>
+                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
+                            <i class="fa fa-paint-brush"></i>
+                        </button>
+                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        </ul>
+                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">北京汽车博物馆 - VET.周培公(https://pg.js.cn)</h1>
+
+                    <div class="right-buttons">
+                        <a href="../../print.html" title="Print this book" aria-label="Print this book">
+                            <i id="print-button" class="fa fa-print"></i>
+                        </a>
+                        <a href="https://github.com/peigong/peigong.github.io" title="Git repository" aria-label="Git repository">
+                            <i id="git-repository-button" class="fa fa-github"></i>
+                        </a>
+                        <a href="https://github.com/peigong/peigong.github.io/edit/master/guide/src/referrence/AI/benz.md" title="Suggest an edit" aria-label="Suggest an edit">
+                            <i id="git-edit-button" class="fa fa-edit"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="search-wrapper" class="hidden">
+                    <form id="searchbar-outer" class="searchbar-outer">
+                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                    </form>
+                    <div id="searchresults-outer" class="searchresults-outer hidden">
+                        <div id="searchresults-header" class="searchresults-header"></div>
+                        <ul id="searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="content" class="content">
+                    <main>
+                        <h1 id="奔驰汽车的创始人夫妇"><a class="header" href="#奔驰汽车的创始人夫妇">奔驰汽车的创始人夫妇</a></h1>
+<p>奔驰这个品牌其实背后有两对"创始夫妇"——卡尔·本茨与贝尔塔·本茨、戈特利布·戴姆勒与艾玛·戴姆勒。有意思的是，这两位汽车先驱一辈子从未谋面，一个在曼海姆、一个在斯图加特，相距不过 80 公里，却各自带着妻子把"无马马车"从梦想变成了产业，直到 1926 年两家公司才合并为戴姆勒-奔驰 。</p>
+<h2 id="卡尔本茨--贝尔塔本茨被低估的共同发明人"><a class="header" href="#卡尔本茨--贝尔塔本茨被低估的共同发明人">卡尔·本茨 × 贝尔塔·本茨：被低估的"共同发明人"</a></h2>
+<h3 id="相识一场社交俱乐部的偶遇"><a class="header" href="#相识一场社交俱乐部的偶遇">相识：一场社交俱乐部的偶遇</a></h3>
+<p>1869 年 6 月 27 日，普福尔茨海姆的"Eintracht（同心）"社交俱乐部组织了一场郊游。23 岁的贝尔塔·林格（Bertha Ringer）坐在马车里，一位没什么钱的年轻工程师凑上来搭话，滔滔不绝地讲着他正在琢磨的"不用马拉的马车"——这个人就是 卡尔·本茨，当时 25 岁，满怀构想但囊中羞涩 。</p>
+<p>贝尔塔不是普通富家小姐。她 1849 年 5 月 3 日出生在普福尔茨海姆一个富裕家庭，父亲卡尔·弗里德里希·林格是资深建筑师兼木匠，母亲叫奥古斯特·弗里德里克。她在普福尔茨海姆的寄宿学校读了十年书，除了缝纫编织这些"女性必修课"，还学过英语、法语、几何和自然研究，对机械和技术创新一直有强烈兴趣 。</p>
+<p>她听完卡尔的构想，认定这个人有戏。</p>
+<h3 id="嫁妆救场婚前两年的关键操作"><a class="header" href="#嫁妆救场婚前两年的关键操作">嫁妆救场：婚前两年的关键操作</a></h3>
+<p>1871 年，卡尔·本茨和别人合伙在曼海姆开了家工厂，但合伙人很不靠谱，连生产工具都被扣押，还背了一身高息贷款。卡尔想买下对方的股份独立经营，却拿不出钱。</p>
+<p>这时候贝尔塔做了一个非常精明的决定——在 1872 年 7 月 20 日两人于普福尔茨海姆 Schlosskirche 教堂举行婚礼之前，提前支取了自己的嫁妆，买下了那个不靠谱合伙人的全部股份。她甚至婚前签了协议，确保 4244 荷兰盾的嫁妆在法律上仍算她的财产 。</p>
+<p>💡 这个操作在当时很关键：按照 19 世纪德国法律，未婚女性可以以商业投资者身份持股，但一旦结婚就失去这个权利。所以贝尔塔抢在婚礼前完成了注资，婚后虽然钱还在支撑卡尔的汽车项目，她的名字却不能再出现在股东名册上 。
+1872 年 7 月 20 日，两人在普福尔茨海姆完婚。婚房后来直接被改造成了工作室 。</p>
+<h3 id="不只是出钱她是真正的技术合伙人"><a class="header" href="#不只是出钱她是真正的技术合伙人">不只是出钱：她是真正的"技术合伙人"</a></h3>
+<p>贝尔塔不是挂名投资人。她经常在车间里跟卡尔一起干：</p>
+<ul>
+<li>两人一起为点火装置缠绕感应线圈</li>
+<li>1879 年元旦，两人在工作室反复调试，二冲程发动机第一次稳定运转起来，"像音乐一样美妙"地响了一个多小时</li>
+<li>她对机械构造有自己的见解，曾建议用皮革刹车片辅助木制刹车，还动手做了电线绝缘处理——但因为已婚女性不能单独申请专利，这些改进都归在了卡尔名下</li>
+</ul>
+<p>卡尔后来回忆："每当我遇到困难，我的妻子会一直跟我站在一起。面对生活中的坎坷，她没有胆怯，而是顽强、勇敢地站了出来。"员工们私下叫她 "工头"（the foreman） 。</p>
+<p>两人一共育有五个孩子：欧根（1873）、理查德（1874）、克拉拉（1877）、蒂尔德（1882）、艾伦（1890）。</p>
+<h3 id="1888-年-8-月-5-日那场改变汽车史的长途驾驶"><a class="header" href="#1888-年-8-月-5-日那场改变汽车史的长途驾驶">1888 年 8 月 5 日：那场改变汽车史的长途驾驶</a></h3>
+<p>1886 年 1 月 29 日，卡尔为"专利机动车一号"拿到了帝国专利（DRP 37435），但没人敢买——这东西噪音大、冒黑烟、链条动不动断，速度比马车还慢，被嘲为"怪物"。卡尔自己都不敢在公开场合开它，整个人陷入低谷 。</p>
+<p>贝尔塔决定做一件大事。</p>
+<p>1888 年 8 月 5 日清晨 5 点多，她没叫醒卡尔，带着 15 岁的欧根和 13（一说 14）岁的理查德，悄悄把一台改进版的"专利机动车三号"（Model III，配了更强劲的发动机和实木辐条轮）开出家门，目的地是普福尔茨海姆看望母亲——单程约 106 公里 。</p>
+<p>这趟旅程后来被认证为人类历史上第一次汽车长途旅行 ：</p>
+<h2 id="途中状况--贝尔塔的应急方案"><a class="header" href="#途中状况--贝尔塔的应急方案">途中状况 | 贝尔塔的"应急方案"</a></h2>
+<p>燃油耗尽 | 在维斯洛赫（Wiesloch）城市药房买了 Ligroin（当时用作燃料的洗涤剂）——这里成了世界上第一个加油站
+油路堵塞 | 用发针疏通
+电路短路 | 用自己的袜带做绝缘垫
+刹车磨损 | 在鲍施洛特找当地鞋匠在"鹰"旅店门前给刹车块钉上皮革衬层——这也是贝尔塔自己早先提过的改进
+陡坡上不去 | 贝尔塔和大儿子在后面推，小儿子在前面开</p>
+<p>⚠️ 有个细节常被忽略：勃兰登堡汽车博物馆曾指出，这趟旅程实际握方向盘的是两个儿子而非贝尔塔本人 。但贝尔塔是策划者、导航者、修车工和决策者——她的女婿后来写道："她比我丈夫勇敢得多，她完成了一次让汽车真正走向大众的旅程。"
+到了普福尔茨海姆已是日落，小城居民围过来看这个"怪物"。贝尔塔第一时间给卡尔发了电报：</p>
+<p>"汽车经受了考验，请速申请参加慕尼黑博览会。"</p>
+<p>五天后她走了另一条路（经布雷滕、布鲁赫萨尔、施韦青根）返回曼海姆，全程约 194 公里。这趟"先斩后奏"的试驾轰动全德，卡尔随后在慕尼黑工业博览会上展出专利车，订单终于来了 。</p>
+<h3 id="晚年和纪念"><a class="header" href="#晚年和纪念">晚年和纪念</a></h3>
+<p>贝尔塔 1944 年 5 月 5 日在拉登堡（奔驰公司所在地）去世，享年 95 岁，两天后被卡尔斯鲁厄理工学院追授荣誉校友 。</p>
+<ul>
+<li>1988 年起，每两年举办一次"贝尔塔·本茨纪念之路"古董车巡游</li>
+<li>这条 Bertha Benz Memorial Route 全长 194 公里，沿 1888 年原路设置了纪念路牌，是一条被认证为"工业文化遗产路线"的旅游线路</li>
+<li>2016 年，她入选美国汽车名人堂（Automotive Hall of Fame）</li>
+</ul>
+<h2 id="戈特利布戴姆勒--艾玛戴姆勒33-岁才结婚把生日礼物做成第一辆四轮汽车"><a class="header" href="#戈特利布戴姆勒--艾玛戴姆勒33-岁才结婚把生日礼物做成第一辆四轮汽车">戈特利布·戴姆勒 × 艾玛·戴姆勒：33 岁才结婚，把生日礼物做成第一辆四轮汽车</a></h2>
+<h3 id="晚婚的发明家"><a class="header" href="#晚婚的发明家">晚婚的发明家</a></h3>
+<p>戈特利布·戴姆勒（1834–1900）比卡尔·本茨大十岁，是施瓦本出身的工程师。他 33 岁才和艾玛（Emma Daimler） 结婚，婚后艾玛操持家务、抚养孩子，全力支持他搞内燃机研究，到 42 岁时脸上已经爬满细纹 。</p>
+<p>戴姆勒的核心搭档其实是威廉·迈巴赫——两人 1882 年在斯图加特迈巴赫家的花园里搭了个玻璃工棚，悄悄改良四冲程内燃机。邻居因为怀疑他们搞危险实验报过警，警察搜查后发现只是一台发动机，虚惊一场 。</p>
+<h3 id="那辆作为生日礼物的四轮汽车"><a class="header" href="#那辆作为生日礼物的四轮汽车">那辆作为"生日礼物"的四轮汽车</a></h3>
+<p>1885 年底，戴姆勒把新研发的发动机装到一辆木质自行车上，做出了世界上第一辆摩托车（由迈巴赫骑着绕内卡河跑了 3 公里）。</p>
+<p>接下来这个故事特别浪漫——</p>
+<p>1886 年，艾玛的 43 岁生日临近。戴姆勒觉得自己亏欠妻子太多，"结婚快 20 年，从没送过像样的生日礼物"。他花 795 马克订购了一辆美国四轮马车，艾玛收到时已经惊喜万分——然后戴姆勒把自制的高速四冲程汽油发动机装到马车后座中间，加装传动和转向机构，车尾还放了散热器，郑重其事地告诉妻子：</p>
+<p>"亲爱的！这是我送你的生日礼物，一辆不用马的'马车'。"</p>
+<p>他拉着艾玛，以 18 公里/小时的速度从斯图加特开到了康斯塔特——这就是世界上第一辆四轮汽油汽车 。</p>
+<p>1890 年戴姆勒正式成立戴姆勒汽车公司（DMG），迈巴赫任总设计师。后来奥地利驻尼斯总领事耶利内克用自己女儿的名字"梅赛德斯"命名并参赛夺冠，这个品牌名就沿用下来 。</p>
+<p>戴姆勒 1900 年 3 月 6 日去世，留下一句名言："要么出类拔萃，要么一事无成（The best or nothing）"——后来成了梅赛德斯-奔驰的品牌基因 。</p>
+<h2 id="两对夫妇的共同交集1926-年的合并"><a class="header" href="#两对夫妇的共同交集1926-年的合并">两对夫妇的共同交集：1926 年的合并</a></h2>
+<p>一战后的通胀和萧条把两家公司都逼到墙角——1919 年戴姆勒和奔驰各自的产量都不到 1000 辆，整个德国汽车制造商从 1924 年的 86 家砍到 1927 年的 19 家。在德意志银行的撮合下 ：</p>
+<ul>
+<li>1924 年 5 月：签互利合作协议，共享设计和采购</li>
+<li>1926 年 6 月 29 日：正式合并为 戴姆勒-奔驰股份公司，新品牌定名"梅赛德斯-奔驰"，车标采用戴姆勒的三叉星（象征陆、海、空通用）</li>
+</ul>
+<p>讽刺又浪漫的是——卡尔·本茨和戈特利布·戴姆勒终生未曾见面，两座城市只隔 80 公里，却在各自的工坊里被两位妻子陪着，各自改写了人类出行史 。</p>
+<p>如果要挑一个画面来概括这两对夫妇，大概是：</p>
+<ul>
+<li>贝尔塔用发针和袜带在乡间公路上把"没人要的怪物"开成了百亿级产业；</li>
+<li>艾玛收到那辆 795 马克马车时不知道，它马上会变成人类第一辆四轮汽车。</li>
+</ul>
+<p>📌 奔驰官网在品牌史里把 1872 年 7 月 20 日（本茨夫妇结婚日）和 1888 年 8 月（贝尔塔的长途驾驶）都列为关键节点——这意味着官方叙事里，贝尔塔早已不是"创始人妻子"，而是共同奠基人 。</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../../referrence/AI/left-right.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <i class="fa fa-angle-left"></i>
+                            </a>
+
+                            <a rel="next prefetch" href="../../referrence/AI/Cadillac-and-Ford.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <i class="fa fa-angle-right"></i>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../../referrence/AI/left-right.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <i class="fa fa-angle-left"></i>
+                    </a>
+
+                    <a rel="next prefetch" href="../../referrence/AI/Cadillac-and-Ford.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <i class="fa fa-angle-right"></i>
+                    </a>
+            </nav>
+
+        </div>
+
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../../elasticlunr.min.js"></script>
+        <script src="../../mark.min.js"></script>
+        <script src="../../searcher.js"></script>
+
+        <script src="../../clipboard.min.js"></script>
+        <script src="../../highlight.js"></script>
+        <script src="../../book.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+    </div>
+    </body>
+</html>

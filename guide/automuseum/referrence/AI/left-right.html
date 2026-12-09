@@ -1,0 +1,277 @@
+<!DOCTYPE HTML>
+<html lang="en" class="rust sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>左舵车和右舵车 - 北京汽车博物馆 - VET.周培公(https://pg.js.cn)</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../../favicon.svg">
+        <link rel="shortcut icon" href="../../favicon.png">
+        <link rel="stylesheet" href="../../css/variables.css">
+        <link rel="stylesheet" href="../../css/general.css">
+        <link rel="stylesheet" href="../../css/chrome.css">
+        <link rel="stylesheet" href="../../css/print.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../../FontAwesome/css/font-awesome.css">
+        <link rel="stylesheet" href="../../fonts/fonts.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="highlight-css" href="../../highlight.css">
+        <link rel="stylesheet" id="tomorrow-night-css" href="../../tomorrow-night.css">
+        <link rel="stylesheet" id="ayu-highlight-css" href="../../ayu-highlight.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../../";
+            const default_light_theme = "rust";
+            const default_dark_theme = "navy";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../../toc.js"></script>
+    </head>
+    <body>
+    <div id="body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('rust')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+            }
+            sidebar_toggle.checked = sidebar === 'visible';
+            html.classList.remove('sidebar-visible');
+            html.classList.add("sidebar-" + sidebar);
+        </script>
+
+        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../../toc.html"></iframe>
+            </noscript>
+            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
+                            <i class="fa fa-bars"></i>
+                        </label>
+                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
+                            <i class="fa fa-paint-brush"></i>
+                        </button>
+                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        </ul>
+                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">北京汽车博物馆 - VET.周培公(https://pg.js.cn)</h1>
+
+                    <div class="right-buttons">
+                        <a href="../../print.html" title="Print this book" aria-label="Print this book">
+                            <i id="print-button" class="fa fa-print"></i>
+                        </a>
+                        <a href="https://github.com/peigong/peigong.github.io" title="Git repository" aria-label="Git repository">
+                            <i id="git-repository-button" class="fa fa-github"></i>
+                        </a>
+                        <a href="https://github.com/peigong/peigong.github.io/edit/master/guide/src/referrence/AI/left-right.md" title="Suggest an edit" aria-label="Suggest an edit">
+                            <i id="git-edit-button" class="fa fa-edit"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="search-wrapper" class="hidden">
+                    <form id="searchbar-outer" class="searchbar-outer">
+                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                    </form>
+                    <div id="searchresults-outer" class="searchresults-outer hidden">
+                        <div id="searchresults-header" class="searchresults-header"></div>
+                        <ul id="searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="content" class="content">
+                    <main>
+                        <h1 id="左舵车和右舵车"><a class="header" href="#左舵车和右舵车">左舵车和右舵车</a></h1>
+<p>左舵与右舵的分野，不是汽车工程师拍脑袋定的，而是“道路靠哪边走”这个更古老的制度，倒逼方向盘去适配的结果。顺序大致是：先有通行方向 → 马车时代形成驾驶位习惯 → 汽车早期左右都有 → 20世纪初被福特T型车和各国法规锁死。</p>
+<h2 id="一汽车出现之前先定的是靠哪边走"><a class="header" href="#一汽车出现之前先定的是靠哪边走">一、汽车出现之前：先定的是“靠哪边走”</a></h2>
+<p>在马车时代，欧洲、日本等地普遍靠左，理由多来自骑乘与武器的实用逻辑：</p>
+<ul>
+<li>骑士右手持矛/剑、左手挽缰，靠左走便于对向来车互相亮出武器侧</li>
+<li>左脚先上镫、右脚跨鞍，从道路左侧上马更顺</li>
+<li>日本武士刀佩左腰，靠左走减少刀鞘磕碰——这是后世附会较多的说法，江户时代并无确凿通行法规记录，真正把左行写进法律是1920年代</li>
+</ul>
+<p>第一个转折点：法国大革命。 革命前法国贵族马车靠左，平民让路；1794年前后巴黎改为一律靠右，带“与旧制度决裂”的政治意味。拿破仑征服欧洲时把右行规则带到荷兰、比利时、西班牙、德意志诸邦、意大利等地，战争退潮后规则却留下了，因为路网和桥梁已经按右行建好。</p>
+<p>第二个转折点：美国。 独立前各州沿英国左行；独立后为与宗主国切割，宾夕法尼亚1792年、纽约1804年、新泽西1813年陆续立法改右；再加上双马邮车驭手右手持鞭、坐左前位，会车时向左探头更清楚，右行在美国扎根。</p>
+<p>英国没被拿破仑征服，1835年用法令把左行固定下来，随后通过殖民输出到印度、澳大利亚、南非、新加坡、中国香港等地。</p>
+<p>到汽车诞生前夕，世界已经分成两阵营：欧陆+美国 = 右行；英国及殖民地+日本 = 左行。</p>
+<h2 id="二早期汽车方向盘位置其实来回摇摆过"><a class="header" href="#二早期汽车方向盘位置其实来回摇摆过">二、早期汽车：方向盘位置其实来回摇摆过</a></h2>
+<p>1886年卡尔·本茨那批最早的车，很多根本不是方向盘，而是地板上的操纵杆（“舵柄”），司机坐哪边取决于怎么省力。1893年法国 Panhard 赛车首次用方向盘替代舵柄后，厂家才开始纠结装左边还是右边。</p>
+<p>早期出现过两种相反逻辑：</p>
+<ol>
+<li>靠路边一侧（右行国家放右、左行国家放左）——方便司机下车量路边间距、跟马车错车</li>
+<li>靠道路中央一侧（右行国家放左、左行国家放右）——车速上来后，超车和会车要看对向车道，中央侧视野更好</li>
+</ol>
+<p>还有一层社会因素：早期车主雇司机，司机坐右后侧方便给后排主人开门，所以一度流行右驾右行。</p>
+<p>变化顺序就是这样来的：</p>
+<p>操纵杆居中/偏左 → 方向盘靠路边 → 车流密度上升 → 方向盘移到靠中央 → 与通行方向绑定成标准
+到1920年代，欧洲大陆车厂发现“右驾+右行”超车看不见对向车，纷纷改左驾；1927年前后欧洲大陆基本统一为“左舵右行”。</p>
+<h2 id="三锁定格局福特t型车--各国立法"><a class="header" href="#三锁定格局福特t型车--各国立法">三、锁定格局：福特T型车 + 各国立法</a></h2>
+<p>1908年福特T型车量产，方向盘固定放左侧，配合美国右行。T型车单车占过全球汽车产量的一半，20年代美国汽车产量占全球90%以上，出口到哪，哪就跟着变右行。</p>
+<p>此后几次大切换：</p>
+<p>时间 | 地区 | 变化
+1920s | 意大利、葡萄牙 | 左行 → 右行
+1940s | 奥地利、匈牙利 | 被占领后改右行
+1946 | 中国 | 全国统一改右行（此前南左北右混杂）
+1967-09-03 | 瑞典（“H日”） | 凌晨4:50全体停车，5:00起改右行
+1971 | 冲绳 | 归还日本后从右行改回左行</p>
+<p>数据来源：</p>
+<p>日本是反例：二战后美军想强推右行，但路网和右舵车保有量太大，改不动，维持左舵…不对，维持右舵左行至今。</p>
+<h2 id="四今天的世界地图怎么形成的"><a class="header" href="#四今天的世界地图怎么形成的">四、今天的世界地图怎么形成的</a></h2>
+<ul>
+<li>左舵右行（约66%国家）：美国、中国、俄罗斯、德法意西等欧陆、巴西——拿破仑 + 福特双重遗产</li>
+<li>右舵左行（约34%国家，但只占全球人口约1/3）：英国、日本、印度、巴基斯坦、澳大利亚、新西兰、南非、新加坡、中国香港、泰国、印尼——几乎全是英国殖民输出，日本和泰国是少数“没被殖民却左行”的例外</li>
+</ul>
+<p>几个有意思的残留：</p>
+<ul>
+<li>意大利兰旗亚（Lancia）：到1960年代还在右舵，为看山路内侧；部分意大利卡车至今右舵</li>
+<li>美加邮政车：故意右舵，邮差不用下车够路边邮箱</li>
+<li>莫桑比克：是现代唯一从右行改回左行的国家，为跟南非、津巴布韦通关</li>
+<li>日本进口车：允许左舵上路，约占进口车15%</li>
+</ul>
+<p>五、把“变化顺序”压缩成一条链</p>
+<ol>
+<li>骑马/马车时代：多数地区靠左（骑士、上马、佩刀逻辑）</li>
+<li>1789–1815：法国大革命 + 拿破仑 → 欧陆大片转右</li>
+<li>1792–1813：美国各州立法转右，与英国切割</li>
+<li>1835：英国立法锁左，殖民输出</li>
+<li>1893：方向盘取代舵柄，位置左/右试错期</li>
+<li>1908：福特T型车左舵右行量产</li>
+<li>1920s：欧陆车厂收敛到左舵右行；1927年前后成欧陆定式</li>
+<li>1924：日本立法锁左行 → 右舵</li>
+<li>1946：中国统一右行 → 左舵；1956解放牌沿用左舵</li>
+<li>1967：瑞典最后一批大转向之一，左行改右行</li>
+<li>至今：约2/3国家左舵右行，1/3右舵左行，边界国用切换桥/立交过渡</li>
+</ol>
+<p>💡 一句话记住因果：通行方向是“因”，方向盘位置是“果”；而这个“因”本身是骑兵习惯 + 法国大革命 + 拿破仑战争 + 美国独立 + 英国殖民 + 福特流水线，六件事叠出来的，不是任何单一技术理由。</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../../referrence/engine.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <i class="fa fa-angle-left"></i>
+                            </a>
+
+                            <a rel="next prefetch" href="../../referrence/AI/benz.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <i class="fa fa-angle-right"></i>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../../referrence/engine.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <i class="fa fa-angle-left"></i>
+                    </a>
+
+                    <a rel="next prefetch" href="../../referrence/AI/benz.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <i class="fa fa-angle-right"></i>
+                    </a>
+            </nav>
+
+        </div>
+
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../../elasticlunr.min.js"></script>
+        <script src="../../mark.min.js"></script>
+        <script src="../../searcher.js"></script>
+
+        <script src="../../clipboard.min.js"></script>
+        <script src="../../highlight.js"></script>
+        <script src="../../book.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+    </div>
+    </body>
+</html>

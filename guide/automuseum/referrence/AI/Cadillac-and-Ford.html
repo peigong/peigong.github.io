@@ -1,0 +1,258 @@
+<!DOCTYPE HTML>
+<html lang="en" class="rust sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>凯迪拉克和福特 - 北京汽车博物馆 - VET.周培公(https://pg.js.cn)</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../../favicon.svg">
+        <link rel="shortcut icon" href="../../favicon.png">
+        <link rel="stylesheet" href="../../css/variables.css">
+        <link rel="stylesheet" href="../../css/general.css">
+        <link rel="stylesheet" href="../../css/chrome.css">
+        <link rel="stylesheet" href="../../css/print.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../../FontAwesome/css/font-awesome.css">
+        <link rel="stylesheet" href="../../fonts/fonts.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="highlight-css" href="../../highlight.css">
+        <link rel="stylesheet" id="tomorrow-night-css" href="../../tomorrow-night.css">
+        <link rel="stylesheet" id="ayu-highlight-css" href="../../ayu-highlight.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../../";
+            const default_light_theme = "rust";
+            const default_dark_theme = "navy";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../../toc.js"></script>
+    </head>
+    <body>
+    <div id="body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('rust')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+            }
+            sidebar_toggle.checked = sidebar === 'visible';
+            html.classList.remove('sidebar-visible');
+            html.classList.add("sidebar-" + sidebar);
+        </script>
+
+        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../../toc.html"></iframe>
+            </noscript>
+            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
+                            <i class="fa fa-bars"></i>
+                        </label>
+                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
+                            <i class="fa fa-paint-brush"></i>
+                        </button>
+                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        </ul>
+                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">北京汽车博物馆 - VET.周培公(https://pg.js.cn)</h1>
+
+                    <div class="right-buttons">
+                        <a href="../../print.html" title="Print this book" aria-label="Print this book">
+                            <i id="print-button" class="fa fa-print"></i>
+                        </a>
+                        <a href="https://github.com/peigong/peigong.github.io" title="Git repository" aria-label="Git repository">
+                            <i id="git-repository-button" class="fa fa-github"></i>
+                        </a>
+                        <a href="https://github.com/peigong/peigong.github.io/edit/master/guide/src/referrence/AI/Cadillac-and-Ford.md" title="Suggest an edit" aria-label="Suggest an edit">
+                            <i id="git-edit-button" class="fa fa-edit"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="search-wrapper" class="hidden">
+                    <form id="searchbar-outer" class="searchbar-outer">
+                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                    </form>
+                    <div id="searchresults-outer" class="searchresults-outer hidden">
+                        <div id="searchresults-header" class="searchresults-header"></div>
+                        <ul id="searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="content" class="content">
+                    <main>
+                        <h1 id="凯迪拉克和福特"><a class="header" href="#凯迪拉克和福特">凯迪拉克和福特</a></h1>
+<p>凯迪拉克从来不属于福特汽车公司，亨利·福特也从来没创办过凯迪拉克——但两家确实在1902年同一个底特律小厂房里擦肩而过，那个厂房先后叫过 Henry Ford Company 和 Cadillac，这就是所有"看起来有关系"的源头。</p>
+<h2 id="一1902年那次分家一切的起点"><a class="header" href="#一1902年那次分家一切的起点">一、1902年那次"分家"：一切的起点</a></h2>
+<p>亨利·福特在1903年成立福特汽车公司之前，已经折腾过两家厂：</p>
+<ul>
+<li>1899年底特律汽车公司（Detroit Automobile Company）：投资人出钱、福特当总工程师，理念不合，1901年初解散</li>
+<li>1901年福特靠造赛车扬名，底特律商人威廉·墨菲等人再拉他入伙，成立 Henry Ford Company，福特仍只任总工程师、持少量股份</li>
+</ul>
+<p>矛盾点和上一次一样：合伙人想走"少造多赚、卖给富人"的定制路线，福特坚持"给普通人造便宜车"。1902年3月福特甩手走人。</p>
+<p>投资人正准备清算资产时，请来底特律精密加工名家 亨利·马丁·利兰（Henry Martin Leland） 做评估。利兰反劝他们别关厂——他自己手上正好有2000台给奥兹莫比尔造、被退货的发动机，干脆拿发动机入股继续造车。1902年8月22日，Henry Ford Company 改名 Cadillac Automobile Company（凯迪拉克汽车公司），名字取自1701年建立底特律城的法国探险家 Antoine de la Mothe Cadillac。</p>
+<p>📌 所以严格说：凯迪拉克的"公司躯壳"确实是福特当年那间厂，但福特本人1902年3月就走了，利兰是8月才进来的接盘者，两人没有共事过一天。凯迪拉克的品牌、路线、技术灵魂全是利兰给的，跟亨利·福特无关。</p>
+<h2 id="二1903年之后两条平行线各走各的路"><a class="header" href="#二1903年之后两条平行线各走各的路">二、1903年之后：两条平行线，各走各的路</a></h2>
+<p>福特这边：1903年6月16日，福特联合12位投资人、凑2.8万美元，在底特律麦克大道租车间成立 Ford Motor Company，占股约25%，任副总裁兼总工程师。1908年T型车问世，850美元一辆，走大众化+流水线，改写全球汽车业。</p>
+<p>凯迪拉克这边：利兰主打精密加工与零件互换。1908年凯迪拉克靠"721种标准零件三车通用"拿下英国皇家汽车俱乐部 杜瓦奖（Dewar Trophy），被称为"世界标准"；1912年电动启动机再拿一次杜瓦奖；1915年首推量产V8。</p>
+<p>1909年7月29日，通用汽车（GM）以约450万美元的通用股票收购凯迪拉克，利兰父子留任管理，凯迪拉克从此成为通用的豪华分部，一直到今天。</p>
+<p>同期还有个小插曲：通用创始人杜兰特曾问福特"卖不卖"，福特开价800万美元现金，杜兰特想用股票换，谈崩——福特汽车公司因此从未被通用收编。</p>
+<h2 id="三亨利福特与凯迪拉克的间接缘分通过林肯"><a class="header" href="#三亨利福特与凯迪拉克的间接缘分通过林肯">三、亨利·福特与凯迪拉克的"间接缘分"：通过林肯</a></h2>
+<p>真正让亨利·福特和凯迪拉克品牌产生第二次交集的，是利兰本人：</p>
+<ol>
+<li>一战期间利兰与通用总裁杜兰特闹翻，1917年8月携儿子威尔弗雷德辞职，另起炉灶建 林肯汽车公司（Lincoln Motor Company），先造飞机发动机</li>
+<li>战后订单取消、经济衰退，林肯1922年濒临破产，利兰去找亨利·福特求助</li>
+<li>福特开出约1200万美元支票买下林肯，还债救场，但把利兰父子扫地出门，林肯从此成为福特旗下豪华品牌</li>
+</ol>
+<p>于是形成一个挺妙的闭环：</p>
+<ul>
+<li>凯迪拉克创始人 = 林肯创始人 = 亨利·利兰</li>
+<li>凯迪拉克今天归通用，林肯今天归福特</li>
+<li>亨利·福特这辈子跟"凯迪拉克"这四个字唯一的关系，就是1902年从那间后来改叫凯迪拉克的厂房里走人，以及二十年后买下了凯迪拉克创始人的第二家公司</li>
+</ul>
+<h2 id="四今天的三层关系一张表说清"><a class="header" href="#四今天的三层关系一张表说清">四、今天的三层关系，一张表说清</a></h2>
+<p>维度 | 凯迪拉克 | 福特汽车公司 | 亨利·福特本人
+公司归属 | 通用汽车（GM）豪华分部 | 独立上市集团（Ford） | 福特汽车创始人，1947年去世
+创办人 | 亨利·利兰 | 亨利·福特 + 12位投资人 | —
+出身厂房 | Henry Ford Company | 原址改名 1903年新租车间 | 1902年3月离开前者
+与对方的关系 | 从未被福特拥有 | 从未拥有凯迪拉克 | 从未参与凯迪拉克经营
+豪华品牌对应 | 凯迪拉克（GM旗舰） | 林肯（Ford旗舰） | 1922年买下林肯（利兰所创）</p>
+<h2 id="五常见的三个误解顺手澄清"><a class="header" href="#五常见的三个误解顺手澄清">五、常见的三个误解，顺手澄清</a></h2>
+<ul>
+<li>❌"凯迪拉克原来是福特的公司" → 只是共用过同一间厂房和一批投资人，公司实体1902年8月就改名换灵魂了</li>
+<li>❌"亨利·福特造过凯迪拉克" → 他1902年3月就离场，凯迪拉克第一辆车1902年10月出厂时他人在自己新公司的筹备期</li>
+<li>❌"福特和凯迪拉克是母子品牌" → 一个是福特集团，一个是通用集团，美系两大车企的旗舰豪华车互为对手（凯迪拉克 vs 林肯）已百年</li>
+</ul>
+<p>💡 记这条链就够了：福特走人 → 利兰接盘改名凯迪拉克 → 通用1909买走 → 利兰再创林肯 → 福特1922买走林肯。凯迪拉克和福特的"血缘"，其实就是利兰一个人串起来的一段底特律往事。</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../../referrence/AI/benz.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <i class="fa fa-angle-left"></i>
+                            </a>
+
+                            <a rel="next prefetch" href="../../referrence/AI/Ferdinand-Porsche.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <i class="fa fa-angle-right"></i>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../../referrence/AI/benz.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <i class="fa fa-angle-left"></i>
+                    </a>
+
+                    <a rel="next prefetch" href="../../referrence/AI/Ferdinand-Porsche.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <i class="fa fa-angle-right"></i>
+                    </a>
+            </nav>
+
+        </div>
+
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../../elasticlunr.min.js"></script>
+        <script src="../../mark.min.js"></script>
+        <script src="../../searcher.js"></script>
+
+        <script src="../../clipboard.min.js"></script>
+        <script src="../../highlight.js"></script>
+        <script src="../../book.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+    </div>
+    </body>
+</html>
