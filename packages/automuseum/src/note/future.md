@@ -1,15 +1,16 @@
 # 未来馆 Hall of Futrue
 
+## 汽车之梦 Automobile Dreams
+
 ## 汽车生活  Auto Life
 
-###
+### 吉利帝豪EV450解剖车（中国）
 
 - 梯度强度
 - 红色，最强结构，热成型钢，A\B\C柱。
 - 黄色，超强钢，结构强度略低。吸能区域，能量释放。
 - 蓝色，高强钢，更弱一些
 
-## 汽车之梦 Automobile Dreams
 
 ## 创新未来 Future Prospect
 
