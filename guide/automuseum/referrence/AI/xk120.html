@@ -1,0 +1,261 @@
+<!DOCTYPE HTML>
+<html lang="en" class="rust sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>英国捷豹XK120汽车的发动机 - 北京汽车博物馆 - VET.周培公(https://pg.js.cn)</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../../favicon.svg">
+        <link rel="shortcut icon" href="../../favicon.png">
+        <link rel="stylesheet" href="../../css/variables.css">
+        <link rel="stylesheet" href="../../css/general.css">
+        <link rel="stylesheet" href="../../css/chrome.css">
+        <link rel="stylesheet" href="../../css/print.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../../FontAwesome/css/font-awesome.css">
+        <link rel="stylesheet" href="../../fonts/fonts.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="highlight-css" href="../../highlight.css">
+        <link rel="stylesheet" id="tomorrow-night-css" href="../../tomorrow-night.css">
+        <link rel="stylesheet" id="ayu-highlight-css" href="../../ayu-highlight.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../../";
+            const default_light_theme = "rust";
+            const default_dark_theme = "navy";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../../toc.js"></script>
+    </head>
+    <body>
+    <div id="body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('rust')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+            }
+            sidebar_toggle.checked = sidebar === 'visible';
+            html.classList.remove('sidebar-visible');
+            html.classList.add("sidebar-" + sidebar);
+        </script>
+
+        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../../toc.html"></iframe>
+            </noscript>
+            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
+                            <i class="fa fa-bars"></i>
+                        </label>
+                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
+                            <i class="fa fa-paint-brush"></i>
+                        </button>
+                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        </ul>
+                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">北京汽车博物馆 - VET.周培公(https://pg.js.cn)</h1>
+
+                    <div class="right-buttons">
+                        <a href="../../print.html" title="Print this book" aria-label="Print this book">
+                            <i id="print-button" class="fa fa-print"></i>
+                        </a>
+                        <a href="https://github.com/peigong/peigong.github.io" title="Git repository" aria-label="Git repository">
+                            <i id="git-repository-button" class="fa fa-github"></i>
+                        </a>
+                        <a href="https://github.com/peigong/peigong.github.io/edit/master/guide/src/referrence/AI/xk120.md" title="Suggest an edit" aria-label="Suggest an edit">
+                            <i id="git-edit-button" class="fa fa-edit"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="search-wrapper" class="hidden">
+                    <form id="searchbar-outer" class="searchbar-outer">
+                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                    </form>
+                    <div id="searchresults-outer" class="searchresults-outer hidden">
+                        <div id="searchresults-header" class="searchresults-header"></div>
+                        <ul id="searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="content" class="content">
+                    <main>
+                        <h1 id="英国捷豹xk120汽车的发动机"><a class="header" href="#英国捷豹xk120汽车的发动机">英国捷豹XK120汽车的发动机</a></h1>
+<p>捷豹 XK120 展车最值得看的地方，其实不在车壳，而在那台发动机——这台车当初就是被造出来给发动机打广告的。这是理解 XK120 和 XK 这个名字的钥匙。</p>
+<h2 id="先说背景一台等不及车展的发动机"><a class="header" href="#先说背景一台等不及车展的发动机">先说背景：一台等不及车展的发动机</a></h2>
+<p>二战期间，威廉·里昂斯（William Lyons）带着总工程师 Bill Heynes、Claude Baily、Wally Hassan，利用在考文垂夜间防火值班的周日晚上偷偷搞一台新机器。等发动机做出来，原本规划要搭载它的 Mark V 轿车底盘还没影，1948 年的伦敦车展却近在眼前 。</p>
+<p>里昂斯干脆亲手画了一台双座敞篷跑车的车身，套在缩短的 Mark V 底盘上，几个月内赶出来，目的只有一个——把新发动机摆到车展聚光灯下 。结果主角意外抢了戏，XK120 本身成了传奇。</p>
+<h2 id="那台发动机xk-直列六缸-dohc"><a class="header" href="#那台发动机xk-直列六缸-dohc">那台发动机：XK 直列六缸 DOHC</a></h2>
+<p>这是捷豹历史上最著名的动力总成，也是战后英国工程界的一张名片。核心规格如下：</p>
+<ul>
+<li>结构：直列六缸，双顶置凸轮轴（DOHC），半球形燃烧室</li>
+<li>排量：3442 cc（3.4 L）</li>
+<li>缸盖材料：铝合金（当时量产机里相当激进的做法）</li>
+<li>供油：双 SU H6 化油器</li>
+<li>输出：160 bhp @ 5000 rpm，扭矩 195 lb·ft @ 2500 rpm</li>
+<li>变速箱：四速手动</li>
+</ul>
+<p>放到 1948 年，这套配置称得上一份高性能清单：</p>
+<ul>
+<li>双顶置凸轮轴是赛车级配置，量产民用车里当时极少见；</li>
+<li>半球形燃烧室让进排气门斜置、火花塞居中，燃烧效率和抗爆性都很好；</li>
+<li>铝合金缸盖既减重又散热，配合双 SU 化油器，把 3.4 升压出 160 马力——里昂斯最初给工程师下的死命令就是“达到老对手 ‘Old Number 8’  Bentley 的 160 bhp”，做到了 。</li>
+</ul>
+<p>捷豹中国官网给这台发动机的一句评价很有分量：“当时世界上首款采用双顶置凸轮轴和半球状燃烧室的量产发动机” 。</p>
+<p>💡 顺带说一句：这台 XK 发动机从 1948 年投产，一直干到 1998 年才正式停产，前后跨度半个世纪，是内燃机史上少见的“长青机”。</p>
+<h2 id="车为什么叫-xk120"><a class="header" href="#车为什么叫-xk120">车为什么叫 XK120</a></h2>
+<p>名字是两段拼起来的：</p>
+<p>“XK”——先说 X。 捷豹经典车俱乐部（Jaguar Classic XK Register）给出的通行解释是：X 代表 Experimental（试验性），K 代表该系列发动机的配置代号（the series of engine configurations）——也就是研发序列里的一个字母编号，并没有对应某个具体英文单词 。</p>
+<p>需要提醒一下：“X=Experimental、K=配置系列代号”. 这是捷豹车迷圈和经典车俱乐部最一致的说法，捷豹官方资料更多笼统地称之为“XK 发动机项目代号”，并没有把两个字母逐一拆开做过官方释义。所以展签或宣传册上如果看到“X 是某某、K 是某某”的漂亮对仗，多半是后人演绎，权威依据有限。</p>
+<p>另外还有个命名背景常被提到：战后捷豹把公司名从 SS Cars 改成 Jaguar，一方面是因为 SS 与纳粹党卫队缩写撞车不吉利，另一方面也顺势启用了 XK 这个新代号，作为战后新一代车型的识别符号 。</p>
+<p>“120”——就好懂了。 指这台车宣称能跑到 120 英里/小时（约 193 km/h），是当年世界上最快的量产车 。为了证明不是吹牛，1949 年 5 月 30 日捷豹把车拉到比利时 Jabbeke 的封闭公路段，请英国媒体现场监督：</p>
+<ul>
+<li>带完整风挡、顶篷和侧窗跑出 126.448 mph</li>
+<li>拆掉挡风加装小导流屏跑出 132.596 mph</li>
+</ul>
+<p>第二天英国报纸全在标题上写这个数字，订单雪片一样飞来——捷豹原本只打算手工敲 200 台铝车身应急，被逼得赶紧上钢制车身模具扩产 。</p>
+<h2 id="这台发动机后来干了什么"><a class="header" href="#这台发动机后来干了什么">这台发动机后来干了什么</a></h2>
+<p>XK120 只是起点。围绕这台 XK 发动机，捷豹衍生出了一整条赛车与跑车的血脉：</p>
+<ul>
+<li>C-Type（XK120C）：轻量化管状车架 + 改进版 XK 发动机 + Malcolm Sayer 的航空式空气动力学车身，1951 年首战即拿下勒芒冠军，1953 年再夺一次，也是勒芒史上首次大量使用盘式刹车的赛车</li>
+<li>D-Type：延续 XK 发动机的竞赛版本，把勒芒三连冠（1955、1956、1957）收入囊中</li>
+<li>E-Type：1961 年登场，依然用进化版 XK 发动机，被恩佐·法拉利称为“史上最美的车”</li>
+<li>量产轿车线：Mark VII、Mark IX 等捷豹豪华轿车也都用 XK 发动机</li>
+</ul>
+<p>一台发动机撑起一个品牌四十余年的赛道荣耀和公路形象，这在汽车史上并不多见。</p>
+<h2 id="回看展柜里的这台车"><a class="header" href="#回看展柜里的这台车">回看展柜里的这台车</a></h2>
+<p>所以站在博物馆 XK120 面前，可以这样读它：</p>
+<p>这是捷豹战后第一代跑车（1948 年伦敦车展亮相，1949 年投产），外形由里昂斯亲手设计，早期为手工铝车身；它存在的首要意义不是卖车，而是把捷豹那台革命性的 3.4L XK 双顶置凸轮轴直列六缸发动机推到世界面前。X 是试验性的意思，K 是发动机配置系列的代号，120 是它敢喊出的极速英里数——这台车、这台发动机、这个名字，一起把捷豹从一家英国小厂送进了跑车名门。</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../../referrence/AI/BMW.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <i class="fa fa-angle-left"></i>
+                            </a>
+
+                            <a rel="next prefetch" href="../../referrence/AI/wind-tunnel.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <i class="fa fa-angle-right"></i>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../../referrence/AI/BMW.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <i class="fa fa-angle-left"></i>
+                    </a>
+
+                    <a rel="next prefetch" href="../../referrence/AI/wind-tunnel.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <i class="fa fa-angle-right"></i>
+                    </a>
+            </nav>
+
+        </div>
+
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../../elasticlunr.min.js"></script>
+        <script src="../../mark.min.js"></script>
+        <script src="../../searcher.js"></script>
+
+        <script src="../../clipboard.min.js"></script>
+        <script src="../../highlight.js"></script>
+        <script src="../../book.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+    </div>
+    </body>
+</html>
