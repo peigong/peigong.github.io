@@ -46,7 +46,7 @@ title: 导游笔记
 - [中国农业博物馆](./guide/ciae)
 - [中国钱币博物馆](./guide/cnm)
 - [周口店遗址](./guide/zhoukoudian)
-- [南海子麋鹿苑](./guide/milupark)
+- [国家动物博物馆](./guide/ioz.cas) - [南海子麋鹿苑](./guide/milupark)
 
 ## 北京的文化
 
