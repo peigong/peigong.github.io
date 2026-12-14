@@ -8,7 +8,7 @@ class MDBookSidebarScrollbox extends HTMLElement {
         super();
     }
     connectedCallback() {
-        this.innerHTML = '<ol class="chapter"><li class="chapter-item expanded "><a href="index.html"><strong aria-hidden="true">1.</strong> 概况简介</a></li><li class="chapter-item expanded "><a href="note/index.html"><strong aria-hidden="true">2.</strong> 讲解提纲</a></li><li><ol class="section"><li class="chapter-item expanded "><a href="note/EN.html"><strong aria-hidden="true">2.1.</strong> 濒危动物</a></li></ol></li></ol>';
+        this.innerHTML = '<ol class="chapter"><li class="chapter-item expanded "><a href="index.html"><strong aria-hidden="true">1.</strong> 概况简介</a></li><li class="chapter-item expanded "><a href="note/index.html"><strong aria-hidden="true">2.</strong> 讲解提纲</a></li><li><ol class="section"><li class="chapter-item expanded "><a href="note/birds.html"><strong aria-hidden="true">2.1.</strong> 鸟类</a></li><li class="chapter-item expanded "><a href="note/EN.html"><strong aria-hidden="true">2.2.</strong> 濒危动物</a></li><li class="chapter-item expanded "><a href="note/Biodiversity.html"><strong aria-hidden="true">2.3.</strong> 动物多样化与进化</a></li><li class="chapter-item expanded "><a href="note/Invertebrates.html"><strong aria-hidden="true">2.4.</strong> 无脊椎动物 Invertebrates</a></li><li class="chapter-item expanded "><a href="note/insects.html"><strong aria-hidden="true">2.5.</strong> 昆虫</a></li><li class="chapter-item expanded "><a href="note/Butterflies.html"><strong aria-hidden="true">2.6.</strong> 蝴蝶</a></li></ol></li></ol>';
         // Set the current, active page, and reveal it if it's hidden
         let current_page = document.location.href.toString().split("#")[0];
         if (current_page.endsWith("/")) {
