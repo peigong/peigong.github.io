@@ -1,6 +1,6 @@
-# 远古时期
+# 远古时期 Prehistoric Times
 
-## 第一单元　中国旧石器时代早期人类及生活
+## 第一单元　中国旧石器时代早期人类及生活 Lower Palaeolithic China
 
 ### 第一组 直立人
 
@@ -11,26 +11,26 @@
 - 蓝田人
 - 北京人
 
-### 第二组 古老的石器工具人
+### 第二组 古老的石器工具 Stone Tools
 
 - 石砧，工作台，圆润无棱、厚度适中的砾(lì)石
 - 石锤，细长平滑的砾石。使用痕迹集中在左侧，说明习惯右手。
 - 石核
 - 石器工具
 
-### 第三组 用火
+### 第三组 用火 Use of Fire
 
 - 烧骨、烧石、烧土
 
-### 第四组　采集和狩猎
+### 第四组　采集和狩猎 Hunting and Gathering
 
 - 朴树籽
 - 剑齿虎
 - 肿骨鹿
 
-## 第二单元 中国旧石器时代中、晚期的人类及文化
+## 第二单元 中国旧石器时代中、晚期的人类及文化 Middle and Upper Palaeolithic China
 
-### 第一组 智人
+### 第一组 智人 Homo sapiens
 
 - 直立人
 - 智人
@@ -44,33 +44,32 @@
 - 丁村遗址位于山西襄汾汾河两岸的阶地上，1954 年首次发掘，是中国学者独立发掘研究的、周口店之外第一个大型旧石器时代旷野遗址。
 - 1627年，最后一头母原牛在波兰自然死亡，整个物种就此终结。
 
-### 第二组 石器技术的改进
+### 第二组 石器技术的改进 Improved Stone Tools
 
 - 间接打片工艺技术制作细石器
 - 磨制和钻孔技术
 
-### 第三组　弓箭、鱼镖的发明与骨、角器的使用
+### 第三组　弓箭、鱼镖的发明与骨、角器的使用 Use of Bone and Antler and the Invention of Composite Tools
 
-### 第四组　原始信仰与原始艺术的萌芽
+### 第四组　原始信仰与原始艺术的萌芽 Origins of Early Spiritual Beliefs and Art
 
 - 赤铁矿粉末
 
-## 第三单元 中国新石器时代的生产与生活
+## 第三单元 中国新石器时代的生产与生活 Life and Production in Neolithic China
 
-### 第一组 农业的发生
+### 第一组 农业的发生 Advent of Agriculture
 
 - 炭化稻谷
 - 骨耜
 - 石磨盘、石磨棒
 - 炭化粟粒
 
-### 第二组 家畜饲养
+### 第二组 家畜饲养 Domestication of Animals
 
 - 家畜形陶器
 
-### 第三组 制陶
+### 第三组 制陶 Pottery
 
-- 制陶
 - 捏塑
 - 模制
 - 泥片贴塑
@@ -127,14 +126,14 @@
 - 1956年甘肃永靖三坪遗址
 - 马家窑文化
 
-### 第四组 编织与纺织
+### 第四组 编织与纺织 Weaving and Textiles
 
 - 陶纺轮
 - 骨梭
 
 ## 第四单元 中国新石器时代的文明化进程
 
-### 第一组 原始信仰与原始艺术的发展
+### 第一组 原始信仰与原始艺术的发展 Growth of Early Beliefs and Art
 
 - 蚌塑龙虎墓
 - 十九节玉琮
@@ -183,17 +182,17 @@
 - 鹤骨
 - 调整音准
 
-### 第二组 文字的萌芽与铜器的产生
+### 第二组 文字的萌芽与铜器的产生 Origins of Writing and Bronze Production
 
 - 单范青铜刀
 
-### 第三组 礼仪制度与权贵阶层
+### 第三组 礼仪制度与权贵阶层 Ritual System and the Nobility
 
 - 白陶鬶
 - 薄胎黑陶高柄杯
 - 九孔石刀
 
-### 第四组 聚落、城堡与战争
+### 第四组 聚落、城堡与战争 Settlements, Walled Cityies, and War
 
 - 陶水管
 - 带箭伤的人骨
