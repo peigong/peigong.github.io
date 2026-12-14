@@ -25,13 +25,11 @@ title: 导游笔记
 ## 北京博物馆
 
 - [中国国家博物馆](./guide/chnmuseum)
-- [跟着周导看军博](https://pg.js.cn/jb/html/)
-- [中国人民革命军事博物馆](./guide/military-museum)
-- [国家自然博物馆](./guide/nnhm)
+- [中国人民革命军事博物馆](./guide/military-museum) - [跟着周导看军博](https://pg.js.cn/jb/html/)
+- [国家自然博物馆](./guide/nnhm) - [国家动物博物馆](./guide/ioz.cas) - [南海子麋鹿苑](./guide/milupark)
 - [中国园林博物馆](./guide/ChinaGardenMuseum) - [园博园](./guide/garden-expo)
 - [北京市规划展览馆](./guide/bjghzlg)
-- [首都博物馆](./guide/capitalmuseum)
-- [北京大运河博物馆](./guide/canalmuseum)
+- [首都博物馆](./guide/capitalmuseum) - [北京大运河博物馆](./guide/canalmuseum)
 - [历代帝王庙](./guide/The-Temple-of-Successive-Emperors)
 - [孔庙和国子监博物馆](./guide/kmgzj) - [给小朋友讲论语](https://pg.js.cn/articles/essay-read-2025-04-06-analects-for-children.html) - [两小儿辩日](https://pg.js.cn/articles/essay-read-2025-04-18-debate-of-children.html)
 - [先农坛（北京古代建筑博物馆）](./guide/xiannong-altar)
@@ -39,14 +37,12 @@ title: 导游笔记
 - [北京鲁迅博物馆](./guide/beijing-luxun-museum)
 - [中国科学技术馆](./guide/cstm) - [北京科学中心](./guide/bjsc) - [北京未来科技馆](./guide/bjfstm)
 - [北京天文馆](./guide/bjp) - [古观象台](./guide/AncientObservatory)
-- [‌中国工艺美术馆](./guide/gmfyg)
-- [保利艺术博物馆](./guide/polyartmuseum)
+- [‌中国工艺美术馆](./guide/gmfyg) - [保利艺术博物馆](./guide/polyartmuseum)
 - [北京汽车博物馆](./guide/automuseum)
 - [中国电影博物馆](./guide/cnfm)
 - [中国农业博物馆](./guide/ciae)
 - [中国钱币博物馆](./guide/cnm)
 - [周口店遗址](./guide/zhoukoudian)
-- [国家动物博物馆](./guide/ioz.cas) - [南海子麋鹿苑](./guide/milupark)
 
 ## 北京的文化
 
