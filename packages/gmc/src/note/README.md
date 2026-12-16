@@ -1,8 +1,7 @@
 # 讲解提纲
 
 ## [地球厅 Gallery of the Earth](./the-earth.md)
-
-## 矿物岩石厅 Gallery of minerals and rocks
+## [矿物岩石厅 Gallery of minerals and rocks](./minerals-and-rocks.md)
 
 ## 宝石厅 Gemstones
 
