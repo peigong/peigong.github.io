@@ -1,8 +1,8 @@
 ---
-title: 导游笔记
+title: 导游讲解
 ---
 
-## 北京景点
+## 景点
 
 - [祡禁城](./guide/the-forbidden-city) - [给小朋友讲故宫](./guide/the-forbidden-city-for-children)
 - [天坛](./guide/the-temple-of-heaven) - [颐和园](./guide/the-summer-palace) - [长城](./guide/the-great-wall) - [明十三陵](./guide/ming-tombs)
@@ -15,7 +15,7 @@ title: 导游笔记
 - [北京大观园](./guide/beijing-grand-view-garden)
 - [雁栖湖](./guide/YanqiLake)
 
-## 北京博物馆
+## 博物馆
 
 - [中国国家博物馆](./guide/chnmuseum)
 - [中国人民革命军事博物馆](./guide/military-museum) - [跟着周导看军博](https://pg.js.cn/jb/html/)
@@ -38,7 +38,7 @@ title: 导游笔记
 - [中国农业博物馆](./guide/ciae)
 - [周口店遗址](./guide/zhoukoudian)
 
-## 北京的文化
+## 其他
 
 - [导游通识](./guide/common)
 - [车讲北京](./guide/driving)
@@ -46,7 +46,7 @@ title: 导游笔记
 - [奥林匹克](./guide/olympics)
 - [北京大学](./guide/PKU) - [清华大学](./guide/Tsinghua)
 
-## 外埠景点
+## 外埠
 
 - [敦煌](./guide/Dunhuang)
 - [只有红楼梦·戏剧幻城](./guide/Unique-Dream-of-Red-Mansion)

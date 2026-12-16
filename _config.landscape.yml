@@ -4,9 +4,9 @@
 # Navigation menu
 menu:
   '首页': /
-  '写作计划': /proposals
-  '导游笔记': /guide
+  '导游讲解': /guide
   '藏书目录': /books
+  '写作计划': /proposals
 # RSS link
 # rss: /atom.xml
 

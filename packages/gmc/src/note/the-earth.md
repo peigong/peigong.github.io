@@ -1,5 +1,7 @@
 # 地球厅 Gallery of the Earth
 
+## 地球 The Earth
+
 - 苏州星图 Chinese Constellations
 - 地球的转动 The Earth's Rotation
 - 季节变化 Changes in the Seasons
@@ -18,6 +20,9 @@
     - 北极周界 40,008 千米 Polar Circumference 40,008 km
     - 赤道周界 40,075 千米 Equatorial Circumference 40,075 km
 - 太阳和月亮造成的潮汐引力 Gravitational pulls from the Sun and Moon
+
+## 持续的地壳运动 Continuous Crustal Movement
+
 - 构造板块 Tectonic Plates
 - 板块边缘 Plate Boundaries
 - 海底运动 Ocean Floor Movement
@@ -40,7 +45,7 @@
 - 火山活动 Volcano Activity
 - 火山弹 Volcanic Bomb
 
-## 地震 Earthquake
+## 地震 Earthquakes
 
 - 地震的诱因 Causes of Earthquakes
 - 地震的分布 Distribution of Earthquakes
