@@ -2,10 +2,8 @@
 
 ## [地球厅 Gallery of the Earth](./the-earth.md)
 ## [矿物岩石厅 Gallery of minerals and rocks](./minerals-and-rocks.md)
-
-## 宝石厅 Gemstones
-
-## 史前生物厅 Gallery of prehistoric life
+## [宝石厅 Gemstones](./gem.md)
+## [史前生物厅 Gallery of prehistoric life](./prehistoric-life.md)
 
 ## 万象几何 the geometry of nature
 
