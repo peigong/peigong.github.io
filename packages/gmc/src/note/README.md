@@ -1,11 +1,12 @@
 # 讲解提纲
 
+## [展馆庭院](./courtyard.md)
 ## [地球厅 Gallery of the Earth](./the-earth.md)
 ## [矿物岩石厅 Gallery of minerals and rocks](./minerals-and-rocks.md)
 ## [宝石厅 Gemstones](./gem.md)
 ## [史前生物厅 Gallery of prehistoric life](./prehistoric-life.md)
 
-## 万象几何 the geometry of nature
+## [万象几何：自然爱数学 the geometry of nature](./the-geometry-of-nature.md)
 
 ## 为国找矿 无上光荣 - 新中国矿产勘查成就展
 
@@ -15,6 +16,9 @@
 - 自力更生 夯基筑底（1949 ~ 1977）
 - 奋楫扬帆 逐浪前行（1978 ~ 2011）
 - 精准发力 再创辉煌（2012年至今）
+- 岩芯
+- 岩芯编录
+- 中国海油深海一号能源站
 
 ## 贝海拾珍 - 贝壳标本展
 
