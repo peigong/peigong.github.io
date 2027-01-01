@@ -5,12 +5,13 @@
 - the Hall of Joyful Longevity 乐寿堂
 - Bower of Well-nourished Harmony 颐和轩
 - 珠宝 jewellery
-- 金银 gold and silver
-- 玉石 jade
 
 ## 盆景 potted landscapes
 
 - 像生盆景／工艺盆景／宝石盆景
+
+## 玉石 jade
+
 - 碧玉雕云龙纹瓮
 - 玛瑙雕螭耳杯
 - 白玉雕茄式洗
@@ -26,3 +27,22 @@
 ### 碧玉雕司寇匜
 
 - 器形按宋人记法是有流、有銴、四足的小匜，体量不大。
+
+## 金银器馆 gold and silver
+
+### 金双凤纹盆
+
+- Gold basin with eight auspicious(/ɔːˈspɪʃəs/) symbols and double phoenix designs
+- 清代帝后卤簿仪仗中有金器八件，包括提炉二、香盒二、盥盆一、水盂一，大小瓶各一，俗称金八件。
+
+### 金嵌珍珠天球仪
+
+- Gold celestial(/səˈlestʃl/) globe inlaid with pearls.
+- The celestial globe, also known as the armillary sphere(/ɑ:ˈmiləri sfiə/), is an instrument(/ˈɪnstrəmənt/) for measuring the motion(/ˈmoʊʃn/) of celestial bodies.
+- The unique gold model was produced by the Imperial Workshop in the Qing dynasty, and boasted(/boʊst/) precious materials and exquisite craftsmanship(/ˈkræftsmənʃɪp/).
+- 球面嵌珍珠为星，计3242颗，标有星名，刻阴线相联，以示星座。
+- 阴刻紫微垣、天市垣和太微垣。
+- 围绕球体装有赤道环和地平环，北极处有时辰盘。
+- 支架为九龙环绕而成，底座嵌珐琅，座心为罗盘（指南针）。
+
+### 金交龙钮奉天之宝玺
